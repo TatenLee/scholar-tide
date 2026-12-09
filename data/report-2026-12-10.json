@@ -1,0 +1,1373 @@
+{
+  "generated_at": "2026-12-09T18:30:19.231821+00:00",
+  "count": 44,
+  "subjects": [
+    "paper"
+  ],
+  "articles": [
+    {
+      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+      "content": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator produces interactions, and the twin stores the resulting object poses. Given renders of the twin and the participants' body motions, the generator jointly produces the two participants' egocentric views. Recovering shared object states from partial views requires linking the generated observations to the same object geometry. Our geometry interpreter predicts object IDs, NOCS maps, and depth to establish correspondences between generated pixels and the twin's known geometry. We combine these correspondences across views to recover object poses, which update the twin and condition later views through its renders. We construct two-person interaction data with synchronized egocentric videos and ground-truth object states for training and evaluation. Our experiments show that updating the twin from generated video makes later views more consistent with object changes made by another participant. Our demonstrations in rooms reconstructed from real captures show how video generation and persistent shared state can support worlds that evolve through participants' interactions.",
+      "published_at": "2026-12-08T18:59:59+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13701v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13701v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13701v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13701v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "双环:数字双子作为多代理视频世界模式的持久共享状态",
+      "content_zh": "当几个人在一个共同的虚拟世界中行动时,一个人所做的改变必须在它离开视线之后继续,并让以后的人看到。 视频生成器可以合成现实的相互作用,但随着时间推移,维持由此产生的物体状态仍然很困难。 我们引入了双环,它将一个视频生成器与一个共享的数字双环结合: 生成器产生相互作用,而双环存储由此产生的物体。 鉴于双胞胎和参与者的身体动议,生成者共同提出两位参与者的自我中心观点。 从部分视图中恢复共享对象状态需要将生成的观测与同一对象几何连接起来. 我们的几何解释器预测对象ID,NOCS地图,以及深度,以建立生成的像素和双子已知几何之间的对应. 我们把这些跨观点的函证结合起来,以恢复对象的姿势,从而通过它来更新双向和条件。 我们用同步的自我中心视频和地面真实对象状态构建两人互动数据,用于培训和评估。 我们的实验显示,从生成的视频中更新双胞胎使得后来的观点更符合另一位参与者对对象的修改. 影片生成与持续共享状态如何支持通过参与者互动而演变的世界。"
+    },
+    {
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "content": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
+      "published_at": "2026-12-08T18:59:55+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13700v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13700v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13700v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13700v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "穿戴法:流线,高品质和互动视频虚拟尝试- 打开",
+      "content_zh": "除了低懒度和高纯度的服装渲染外,流线虚拟试装框架还需要模型化的用户-服装交互(如夹克开口,头罩举重),以更好地反映人们在实践中如何尝试穿衣服. 在这项工作中,我们介绍了《穿衣法》,这是一个流畅、高质量和互动的试验框架。 首先,我们开发了一条高效的管道,建造一个培训三胞胎的管道,其中包括一个源视频,一个服装图像,以及一个具有丰富的互动内容的目标视频. 其次,我们设计了一个多任务培训范式,使视频虚拟尝试与其他相关任务(图像尝试,一般视频编辑等)受益. 第三,为了优化互动反应,我们提出以事件为导流增强学习,探索在互动活动附近推展叉线,并不仅根据当前的块计算奖励,而且考虑未来的轨迹. 我们还采用了Wear Act-Bench,这是衡量服装忠贞、长期一致性和相互作用正确性的基准。 实验结果表明,《服装法》在公共和我们拟议的基准上都取得了最先进的业绩。 项目网页:https://taobaotmall-algorythmproducts.github.io/wearact/"
+    },
+    {
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "content": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 human-verified tasks across eight capability categories, stratified by three difficulty levels and strong versus weak inter-image dependencies. We evaluate ten representative MLLMs under four protocols: Direct, Tool, Tool Search, and Code. The tool-based protocols expose 61 single- and multi-image visual tools. Beyond final-answer accuracy, our flexible process-level evaluation measures trajectory intent, step correctness, and tool-use efficiency while accommodating equivalent operations and valid execution orders. Results reveal a substantial capability gap: the strongest model reaches only 62.86% accuracy, while specialized TWI models remain below 29%. Tool access is not uniformly beneficial, improving GPT-5.4 Thinking by 11.16 percentage points but reducing Thyme by 4.92 points. Moreover, most models severely underuse multi-image tools relative to expert trajectories, and higher-quality trajectories consistently align with better final-answer accuracy. Together, these findings show that effective TWMI depends not on tool access alone, but on an agent's ability to select and coordinate appropriate visual operations across images. Code is available at https://github.com/lxysl/TWMI-Bench.",
+      "published_at": "2026-12-08T18:59:53+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13699v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13699v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13699v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13699v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "TWMI- Bench: 跨多个图像的活跃视觉代理基准",
+      "content_zh": "多式联运大语言模型正在从被动视觉感知器演化为用工具或代码转换图像的主动视觉代理,这种范式被称为Think-With-Images(TWI). 然而,现有的评价主要集中于一个单一的焦点图像,使用小型固定工具库存,并提供僵硬的流程监督,使得图像之间协调的视觉操作基本上没有经过测试。 我们引入了TWMI-Bench,这是思维-多元图像(TWMI)的基准. 它包含8个能力类别的1 349项经人验证的任务,分为3个难度级和强弱的图像间依赖。 我们根据四项协议评估10项具有代表性的MLLM:直接、工具、工具搜索和代码。 基于工具的协议暴露了61个单像和多像的视觉工具. 除了最后回答的准确性外,我们灵活的流程级评价还衡量轨迹意图、步骤正确性和工具使用效率,同时顾及同等业务和有效执行命令。 结果显示能力差距很大:最强模型的精度只有62.86%,而专业TWI模型仍然低于29%。 工具访问不统一有益,使GPT-5.4思维提高了11.16个百分点,但Thyme减少了4.92个百分点. 此外,大多数模型相对专家的轨迹而言,严重不足地使用了多图像工具,而质量较高的轨迹始终与更好的最终答案准确性保持一致。 这些调查结果共同表明,有效的TWMI不单取决于工具访问,而取决于一个代理在图像之间选择和协调适当的视觉操作的能力. 代码见https://github.com/lxysl/TWMI-Bench."
+    },
+    {
+      "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+      "content": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. A dedicated camera encoder integrates supplied camera parameters into the multimodal representation, where camera tokens interact with geometric and semantic features through shared attention. Joint geometric and language learning couples camera estimation with depth and three-dimensional scene structure, retaining geometric supervision as the model learns to answer spatial questions. The same camera interface supports RGB-only inference through learned queries, allowing scene reconstruction and spatial reasoning directly from images. Experiments demonstrate improved geometric perception and spatial reasoning, with all public benchmark results obtained from RGB input alone. GeoCompass achieves the highest RE-VSI average among the evaluated models below 7B and the highest MindCube score among the compared methods. Our code, checkpoints, and data will be publicly available soon.",
+      "published_at": "2026-12-08T18:59:35+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13697v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13697v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13697v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13697v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "GeoCompass:用于空间感知和理性的照相机-软件几何VLM",
+      "content_zh": "一个图像记录一个三维场景的投影,因此物体的表面位置和大小共同取决于场景结构和相机配置. 因此,查看几何学为重建场景和对其空间关系的推理提供了共同的参考. 我们引入了GeoCompass,一种相机知几何视觉语言模型,通过将相机几何作为输入模式和预测目标来明确这种连接. 专用的相机编码器将所提供的相机参数整合到多式联运代表中,其中相机符号通过共享关注与几何和语义特征相互作用. 联合几何学和语言学情侣相机在深度和三维场景结构下进行估计,随着模型学习解答空间问题,保留几何监督. 同一相机接口通过学到的查询支持仅RGB的推论,可以直接从图像中进行场景重建和空间推理. 实验展示了几何感知和空间推理的改善,所有公共基准结果仅从RGB输入中获得. GeoCompass在7B以下的评价模型中实现了最高的RE-VSI平均值,在比较方法中实现了最高的MindCube分数. 我们的密码、检查站和数据 很快就会公开"
+    },
+    {
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "content": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the programs directly, either as text or through an interactive control UI. For training, we extract keyframes from augmented professional motion-graphics templates, whose deterministic execution gives the exact geometry and timing of every entity, and fine-tune a pretrained video diffusion transformer with low-rank adapters. Trained solely on motion graphics, the model follows these programs more closely than existing controls, including on realistic videos and editing. On realistic and motion-graphics benchmarks with exact spatiotemporal references, Program2Video achieves better geometric and temporal accuracy than multiple baselines and commonly used input representations, which a user study and a VLM judge additionally confirm. On Physics-IQ Verified, it lifts the base model Wan 2.2 by +12 pts. Code and benchmarks will be released upon acceptance. Project webpage at https://program2video.github.io/",
+      "published_at": "2026-12-08T18:55:21+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13678v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13678v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13678v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13678v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "程序2视频:视觉节目作为可控视频生成的统一词汇",
+      "content_zh": "精密的瞬间控制对于创造性的视频生成至关重要,然而文本和图像提示离开布局,运动,以及时间的描述在很大程度上不够明确. Denser控制器,如点轨道或3D代号随时间推移难以编写,在多个对象一起移动时,可以预测会编辑. 我们主张,控制表示应(一) 将多种因素(例如身份、位置、运动、时间、堆放顺序和相机移动)编码在一个统一的控制空间中,用于监督视频生成器,(二) 用户和LLM代理人易于编写和预测修改。 我们引入了 Program2Video,它用我们特定域语言(DSL)写的紧凑的视觉程序来控制视频,一个编译器从中计算运动. 编译的程序被光栅化成控制视频,在引用视频模型前可以进行预览和编辑. 异源控件编译成一个共享词汇,可以合并,用户直接编辑程序,或者作为文本,或者通过交互式控制UI. 为了进行培训,我们从强化的专业运动图样板中提取了键框,其确定性执行给出了每个实体的确切几何和时间,并用低档适配器微调了一台经过预先训练的视频传播变压器. 该模型仅对运动图形进行训练,它比现有的控制更紧密地遵循这些程序,包括现实的视频和编辑. 在具有精确瞬间参照的实事求是和运动图基准方面,方案2视频比多基线和常用输入表示更精确地几何和时间,用户研究和VLM评断进一步证实了这一点。 在物理-IQ验证上,它通过+12 pts提升基模Wan 2.2. 守则和基准一旦接受,将予以公布。 项目网页:https://program2video.github.io/"
+    },
+    {
+      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+      "content": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operational compliance remain under-evaluated by current benchmarks. To bridge this gap, we introduce FORGE-Bench, a benchmark for evaluating the industrial functional fidelity of video generation models. FORGE-Bench spans five industrial domains and evaluates six complementary dimensions: industrial logic and fact alignment, geometric integrity, physical plausibility, temporal consistency, reference and motion fidelity, and application usefulness. It comprises 500 carefully constructed text-image pairs and evaluates ten video generation models on the same tasks. Our evaluation uses evidence-grounded, axis-specific score caps for detected failures and scales the six-axis mean once by required-event coverage, accounting for missing essential events while preserving diagnostic scores. We further introduce weakness targets to support targeted analysis of model failure modes. Reaggregating complete cached judgments, the best-performing model achieves an event-gated overall score of 34.23 out of 100, averaged across its 500 tasks. Models struggle particularly with industrial logic and physical constraints, with mean event-gated axis scores of only 12.61 and 19.70 for industrial logic and fact alignment and physical plausibility, respectively.",
+      "published_at": "2026-12-08T18:24:07+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13637v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13637v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13637v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13637v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "FORGE-Bench:面向工厂的工业视频生成理性和生成评价",
+      "content_zh": "最近文本图像到视频(TI2V)生成的进步,将不切实际的产出转化为视觉令人信服的视频. 现有基准主要评估视觉质量、时间一致性和物理可信性。 然而,工业任务忠于职守、结构完整性和业务合规性仍然受到现行基准的低估。 为了弥补这一差距,我们引入了FORGE-Bench,这是评价视频生成模型的工业功能可靠性的基准. FORGE-Bench跨越五个工业领域,并评价六个相辅相成的方面:工业逻辑与事实对齐,几何完整性,物理可信性,时间一致性,参考和运动忠诚度,以及应用的实用性. 它包括500个经过精心构建的文本图像配对,并评价10个视频生成模型的相同任务. 我们的评价采用有证据依据的、按轴对已发现的故障的分数上限,并按要求的活动覆盖面对六轴平均值作一次分数,计算缺失的基本事件,同时保留诊断分数。 我们进一步引入弱点指标,以支持对模型故障模式进行有针对性的分析。 重新汇总完整的缓存判断,最佳表现模式实现事件定型总分34.23分,达到500项任务的平均值. 模型尤其与工业逻辑和物理制约发生斗争,平均事件定轴分数分别为12.61分和19.70分,分别用于工业逻辑和事实对齐和物理对齐."
+    },
+    {
+      "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
+      "content": "Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation models: critical evidence is often small, sparse, and spatially distributed across a broad visual field. Answering such questions requires not only locating task-relevant regions, but also integrating them according to the intent of the question. Many existing approaches rely on early token pruning or post-hoc test-time refinement, potentially discarding useful evidence before reasoning or introducing additional visual exploration during inference.\n  In this work, we present FOVIS, a new framework that enables native selective computation for ultra-high-resolution remote sensing imagery. Inspired by human foveal vision, FOVIS introduces Foveated Attention, which organizes visual tokens into 2D spatial chunks and focuses computation on a small set of task-relevant ones. At its core, Foveal Routing combines affinity-based scoring for query--chunk relevance estimation with intent-guided scoring to steer attention toward regions emphasized by the question. This gives the model an intrinsic mechanism to couple visual evidence grounding with reasoning.\n  To better evaluate this capability, we introduce R$^3$-VQA, a reasoning-oriented visual question answering benchmark for ultra-high-resolution remote sensing, comprising 2K samples across 5 reasoning types. Built on Qwen3-VL-8B, FOVIS achieves the highest scores on three existing UHR remote sensing benchmarks and R$^3$-VQA, and improves the four-benchmark average by 18.7\\% relative to its base model, while maintaining competitive inference efficiency.",
+      "published_at": "2026-12-08T18:13:32+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13625v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13625v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13625v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13625v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "FOVIS:用于超高分辨率遥感的视野VISion",
+      "content_zh": "超高分辨率遥感推理对基础模型提出了独特的挑战:关键证据往往很小,稀少,空间分布在广阔的视觉领域。 回答这些问题不仅需要找到与任务有关的区域,还需要根据问题的意图加以整合。 许多现有方法都依赖于早期象征性的探险或模拟试验后时间的改进,有可能在推理之前抛弃有用的证据,或在推论中引入额外的视觉探索.\n在这项工作中,我们介绍了FOVIS,这是一种新的框架,它使当地能够对超高分辨率遥感图像进行选择性计算。 FOVIS在人类的foveal视觉的启发下,引入了Foveated Region,它将视觉符号组织为2D空间块,并专注于一组与任务相关的小块. 作为其核心,Foveal Routing将基于亲和性的评分与意图指导评分结合起来,以引导人们关注问题所强调的区域。 这使得模型有了内在的机制,可以将视觉证据与推理联系起来。\n为了更好地评估这一能力,我们采用了R$^3$-VQA,这是超高分辨率遥感的面向推理的视觉问题回答基准,由5种推理类型的2K个样本组成. FOVIS建于Qwen3-VL-8B上,在三项现有的UHR遥感基准和R$^3$-VQA上达到最高分数,并在保持竞争性推论效率的同时,将四标平均比基数提高18.7×××××××."
+    },
+    {
+      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+      "content": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations. We introduce SimNet++, a dataset reconstructed from all 1006 ScanNet++ scenes as physically interactive twins, with instance, part, articulation, material, and physical property annotations. From a multi-view image capture of a scene, we reconstruct it as an editable, part-based scene program. The scene programs are constructed by multimodal LLM agents orchestrated to create reusable part-based object programs specifying objects, parts, joints, and physical properties. To achieve accurate alignment to the real observations, we introduce a part-aware geometric alignment to fit rigid alignment, joint states, and local nonrigid corrections. To produce physically interactive reconstructions, we use observation-grounded physical refinement, combining visual, geometric, and physical checks to guide reconstruction at both object and scene levels, addressing penetration, instability, and articulation motion.",
+      "published_at": "2026-12-08T18:09:38+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13621v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13621v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13621v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13621v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "SimNet++:从真正的抓取到物理互动世界",
+      "content_zh": "真实的场景记录了人们如何通过小物体,可移动部件,以及由它们相互作用形成的杂乱安排来利用空间. 重建这些场景需要恢复这些真实观测中反映这些复杂安排的详细几何和物理结构. 我们介绍SimNet++,一个从所有1006 ScanNet++场景中重建成物理交互双胞胎的数据集,其中包含实例,部分,表达,材料,以及物理属性说明. 从一个场景的多视图图像捕捉中,我们把它重建为一个可编辑的,部分的场景程序. 场景程序由多模式 LLM 代理构建, 以创建可重复使用的部分对象程序, 指定对象、 部件、 关节和物理属性 。 为了精确地与真实的观测对齐,我们引入了部分意识的几何对齐,以适应刚性对齐,联合状态,以及局部的非刚性校正. 为了产生物理交互的重建,我们利用观察基础的物理改进,结合视觉、几何和物理检查,指导物体和场景的重建,解决渗透、不稳定和表达运动。"
+    },
+    {
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "content": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/",
+      "published_at": "2026-12-08T18:02:58+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13611v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13611v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13611v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13611v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "VAGA:实现机器人基础模型可扩展子任务监督",
+      "content_zh": "近期的机器人基础模型使用高级政策将复杂任务分解为可执行的子任务,减轻低级视觉语言动作(VLA)政策的推理负担. 然而,大多数现有的机器人数据集只提供插曲级指令,缺乏用于监督高层次规划和次任务附加条件的动作生成所需的时间对齐的子任务说明. 基于视觉语言模型(VLM)的现有方法可以忽略机器人视频中的关键事件,限制了子任务说明的准确性. 为了解决这一问题,我们提议进行目视行动分组子任务说明。 我们的关键见解是,围绕单个机器人身体部位运动模式变化的视觉观察提供了任务进展的关键证据. VAGA检测到可视化信号改变,将动作事件边界本地化,然后使用边界框的可视化证据来引导一个VLM将动作事件汇总到子任务中. 关于我们人类附加说明的VAGA-Bench和下游机器人学习任务的实验表明,对高级政策、VLA模型和世界模型的时间注释质量和有效监督有所改善。 这项工作的项目网页见https://hu-zijing.github.io/VAGA/。"
+    },
+    {
+      "title": "High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings",
+      "content": "Widely available global elevation products such as Copernicus DEM GLO-30 provide broad coverage, but often retain digital surface model (DSM)-like biases over vegetation and built structures, limiting their use as bare-earth digital terrain models (DTMs). This study tests whether geospatial foundation model embeddings can serve as transferable auxiliary context for refining such products, and whether their utility depends on fusion design. Using released AlphaEarth embeddings as the evaluated foundation model representation, we formulate GLO-30-to-terrain refinement as residual learning across 113 areas of interest in the conterminous United States, with a 10 m bare-earth DTM from the U.S. Geological Survey 3D Elevation Program (3DEP) as reference. We compare AlphaEarth with conventional Sentinel-1/2 composites under an AOI-level random split and a Leave-One-Ecoregion-Out (LOEO) geographic transfer protocol, using three matched fusion designs: naive early concatenation, dual-branch bottleneck concatenation, and DualBranch-FiLM, a DEM-centric feature-wise linear modulation architecture that conditions the elevation pathway with auxiliary features. Under DualBranch-FiLM, AlphaEarth reduces random-split RMSE from 2.35 m with Sentinel-1/2 to 1.95 m and lowers LOEO macro-averaged RMSE from 3.14 m to 2.61 m. The same configuration also yields the lowest terrain-derivative errors, indicating that elevation improvements are accompanied by better topographic fidelity. Stratified analyses show that improvements are concentrated in dense-canopy, impervious, and steep-slope regimes, where DSM-like biases are expected to be strongest. These results suggest that AlphaEarth embeddings can support scalable DSM-to-DTM refinement when integrated through a DEM-centric modulation architecture; whether similar benefits extend to other foundation model embeddings remains to be tested.",
+      "published_at": "2026-12-08T18:00:18+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13604v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13604v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13604v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13604v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "利用嵌入地理空间基础模型的全球高地产品高分辨率地形测绘",
+      "content_zh": "哥白尼DEM GLO-30等广泛可用的全球高地产品提供广泛的覆盖,但往往保留了类似数字表面模型(DSM)的对植被和建筑结构的偏差,限制了它们作为裸土数字地形模型的使用. 本研究测试地理空间基础模型嵌入能否作为提炼此类产品的可转移辅助上下文,其效用是否取决于聚变设计. 我们利用释放的AlphaEarth嵌入物作为评价的基础模型代表物,制定GLO-30至地铁改进法,作为美国极致的113个感兴趣地区的剩余学习,并以美国地质调查局3D梯级方案(3DEP)的10米裸土DTM作为参考。 我们利用三种匹配的聚变设计,将AlphaEarth与常规的Sentinel-1/2复合材料进行AOI级随机分解和Leave-One-Ecorea-Out(LOEO)地理转移协议的比较:天真早期接合,双分支瓶颈接合,和DualBranch-FiLM,一种以DEM为中心特征的线性调制结构,它为高程带辅助特征的条件。 在DualBranch-FiLM下,阿尔法 地球将随机分解的RMSE从2.35米与哨兵-1/2减少到1.95米,并将LOEO宏观平均RMSE从3.14米降到2.61米. 同样的布局也产生最低的地形变化误差,表明在改善海拔的同时,地形也更加忠实。 分级分析表明,改进集中在密集的冠状、无孔不入和陡峭的斜坡制度,预计在这种制度下,类似于DSM的偏见最强烈。 这些结果表明,AlphaEarth嵌入在通过以DEM为中心的调制架构进行集成后,可以支持可伸缩的DSM到DTM的完善;类似的好处是否延伸到其他基础模型嵌入,仍有待测试."
+    },
+    {
+      "title": "EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning",
+      "content": "Driving decisions are governed by how agents and the ego vehicle move and how the scene evolves. Event cameras capture these dynamics with microsecond latency and high dynamic range, even at night and under glare, where frames degrade. Existing event-language data, however, focus on scene content and coarse motion categories, cover few scenes and adverse conditions, and derive their answers from RGB frames via language models, so their questions are biased toward frame-visible content and offer limited evidence on the role of events in motion reasoning and planning. We present EventPilot, a large-scale benchmark for dynamic driving reasoning and planning with events grounded solely in physical and geometric truth. Across eight real and simulated driving datasets, its 1.76M question-answer pairs over 21 types query metric motion, closing speed, time-to-collision, and future trajectories under matched clean, degraded, and real adverse frames. Built on this benchmark, EventPilot-VLM integrates events into a pretrained VLM through gated local event injection, binding fine-grained motion to its corresponding image region while preserving pretrained visual semantics and token layout, alongside compact global temporal tokens for scene-level dynamics, enabling single-stage training with no separate alignment. Our model achieves state-of-the-art performance across all conditions over general, driving, and event-based VLMs. Compared against an identical RGB-only model, events yield substantial gains on degraded frames, real adverse scenes, and barely visible targets, while lowering open-loop planning error without ego status, showing that event streams recover both agent and ego dynamics where frames fail.",
+      "published_at": "2026-12-08T17:58:04+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13599v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13599v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13599v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13599v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "事件助理:动态驱动的相机",
+      "content_zh": "驾驶决定取决于代理商和自负车如何移动以及场景如何演变. 事件摄像头以微秒潜伏和高动态范围来捕捉这些动态,甚至在夜晚和光照下,帧在其中降解. 然而,现有的事件语言数据侧重于场景内容和粗糙的运动类别,覆盖了少数场景和不利条件,并通过语言模型从RGB帧中获取答案,因此他们的问题偏向于帧可见的内容,对事件在运动推理和规划中的作用提供有限的证据. 我们介绍的是EventPilot,这是一个用于动态驱动推理和规划的大规模基准,其事件完全基于物理和几何真实性。 通过8个真实和模拟的驱动数据集, 它的1.76M问答对 超过21种查询度量度运动,关闭速度,时间到碰撞, 以及未来轨迹在匹配的干净,退化, 和真实的不利框架下。 EventPilot-VLM在这个基准上建成,通过有门的局部事件注入,将事件集成到预先训练的VLM中,将精细的纹理运动绑定在相应的图像区域,同时保留预先训练的视觉语义和符号布局,同时为场景动态提供紧凑的全球时间标志,使得单级训练能够不单独对齐. 我们的模式在一般、驾驶和基于事件的VLM等所有条件下都取得了最先进的业绩。 与相同的RGB模式相比,事件在退化的帧、真实的负面场景和几乎不可见的目标上产生巨大的收益,同时在不自负状态下降低开放启动的规划错误,表明事件流在帧失败时既恢复了代理动力,又恢复了自我动力。"
+    },
+    {
+      "title": "A Temporal Geometric-Information Coordination Framework for Smile Authenticity Recognition: Toward Socially Aware Robotics",
+      "content": "Distinguishing genuine from posed smiles is a challenging aspect of facial behavior recognition in socially aware robotics. We propose Temporal Geometric Information Coordination (T-GIC), a compact feature extraction framework that augments conventional facial geometry with signed, symmetric short-lag correlations between eyebrow and cheek trajectories. On PEDFE, T-GIC improves mean ROC-AUC from 0.7905 to 0.8109 under repeated nested subject-disjoint cross-validation, adding only 12 coordination features. Lag-specific ablations, adapted facial-dynamics baselines, temporal surrogate controls, and subject-level robustness analyses provide evidence of its complementary discriminative value on PEDFE. Supplementary feature-level investigations on KDEF-dyn, DISFA, and DISFA+ characterize cross-region temporal dependencies across different facial-expression conditions. These findings highlight the potential of compact, interpretable temporal representations for smile authenticity recognition in socially aware robotic systems.",
+      "published_at": "2026-12-08T17:58:01+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13598v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13598v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13598v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13598v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "微笑真实性识别的瞬间几何信息协调框架:迈向社会意识机器人",
+      "content_zh": "区分真实与假笑是社会意识机器人中面部行为识别的一个挑战性方面. 我们提议进行时间几何信息协调(T-GIC),这是一个紧凑的特征提取框架,通过在眉毛和脸颊轨迹之间签名的、对称的短基关系来增强传统的面部几何。 在PEDFE上,T-GIC在反复嵌入对象-脱节交叉验证下改进了ROC-AUC从0.7905到0.8109,只增加了12个协调特征.  Lag 特异性放大镜、 调整后的面部动力学基线、 时间代位控制, 以及主题层面的强性分析, 提供了证据, 证明它对 PEDFE 具有互补的歧视性价值。 对KDEF-dyn、DISFA和DISFA+进行补充特征级调查,说明不同面部表情条件的跨区域时间依赖性。 这些发现突出表明,在具有社会意识的机器人系统中,可进行紧凑、可解释的时间表述,以确认微笑的真实性。"
+    },
+    {
+      "title": "MOCA: Multi-Object Clustering and Assembly with Rectified Point Flow",
+      "content": "Fragments from multiple broken objects are often found mixed together with unknown object membership and count. Yet, existing learning-based shape assembly methods assume that fragments belong to a single object. We introduce MOCA, a model that jointly clusters and assembles fragments from an unknown number of objects into the final shapes. MOCA couples rectified point flow with object-membership prediction, learning a shared fracture-surface geometry prior for both clustering and assembly within a single model. To train and evaluate our approach, we also introduce MOCA-Benchmark, a set of metric-scale collections of up to ten objects built from four fracture datasets. On six-object collections, MOCA reaches 88.2% part accuracy and 0.92 adjusted Rand index (ARI), approaching existing single-object assembly methods given ground-truth groups and anchors, while two-stage pipelines built on existing methods reach at most 50.4%.",
+      "published_at": "2026-12-08T17:42:22+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13582v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13582v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13582v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13582v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "MOCA:多目标组合和装配经校正的点流",
+      "content_zh": "多个破碎物体产生的碎片往往与未知物体的构成和计数混合. 然而,现有的基于学习的形状组装方法假设碎片属于单个物体. 我们引入MOCA,一种将不明数量物体的碎片组合成最终形状的模型。 MOCA夫妇通过对象成员预测修正了点流,在一个单一模型内先学习一个共同的断裂表面几何学。 为了训练和评价我们的方法,我们还引入了MOCA-Benchmark,这是一套由四个断裂数据集建造的最多10个物体组成的计量尺度的集合. 在六个对象收集上,MOCA达到了88.2%的部分精度和0.92调整后的Rand指数,接近现有的单对象组和锚的单对象组装方法,而基于现有方法的两级管道达到最多50.4%。"
+    },
+    {
+      "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+      "content": "Earth observation archives hold decades of imagery, yet finding where and when a described change occurred remains an open problem. We formulate open-vocabulary change localization: given a change query in natural language, find where it happened in an archive of image sequences, when, and both. We contribute two datasets annotated from scratch: FCEarth, 1,529 satellite sequences from around the world, and FCPrague, 1,178 new aerial sequences that cover Prague over twenty years. We also introduce ChangeScan, a training-free method that works with any vision-language model (VLM): it scores every span of a sequence to find where, and every step to find when. We compare it with 18 baselines from six families, repurposed for the new task. ChangeScan is the best method overall on both datasets, answers a query in under a second, and improves as VLMs improve. However, finding a change in space and time is still an open challenge.",
+      "published_at": "2026-12-08T17:32:17+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13564v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13564v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13564v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13564v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "寻找地球上的变化:开放词汇 改变地球观测的本地化",
+      "content_zh": "地球观测档案存有数十年的图像,然而,在所述变化发生地点和时间的发现仍然是一个尚未解决的问题。 我们制定开放- vocabulary 更改本地化: 给自然语言的更改查询, 在图像序列的档案中找到它发生地点, 何时, 以及两者。 我们提供了两个从零开始注解的数据集:FCEarth、来自世界各地的1,529个卫星序列和FCPrague、覆盖布拉格20年的1,178个新的航空序列。 我们还引入了 ChangeScan,一种与任何视觉语言模型(VLM)相配合的无训练方法:它在每个序列的间隙评分以找到地点,以及找到何时的每个步骤. 我们把它与六个家庭的18个基准相比较,这些基准重新用于新的任务。 ChangeScan是两个数据集整体上最好的方法,在秒下回答一个查询,随着VLM的改进而改进. 然而,寻找空间和时间的变化仍然是一个公开的挑战。"
+    },
+    {
+      "title": "AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes",
+      "content": "Active infrared (IR) stereo cameras provide intensity and depth even when lights are absent, making them an alternative for robots in low-light and unlit environments. Their projector, however, also projects a dense dot pattern onto every IR frame. Because a dot's image position follows the depth of the surface it lands on rather than camera motion, a feature tracker that locks onto the pattern can report almost no movement while the camera travels several metres. We present AERIS-SLAM, a sparse IR-depth SLAM system that removes projector responses with morphological opening and tracks scene boundaries instead. On six Vicon referenced indoor recordings, unmodified ORB-SLAM3 stays initialised on raw IR yet fails to detect any motion over 7.9 to 26.4m paths, while AERIS-SLAM tracks every frame with minimal absolute trajectory error. Component tests show that suppressing the pattern alone is not enough, and that the correlated residual and directional weighting are what make tracking reliable.",
+      "published_at": "2026-12-08T17:13:28+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13533v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13533v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13533v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13533v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "AERIS-SLAM:用于极低光度场景的主动-辐射强力红外结构SLAM",
+      "content_zh": "主动红外(IR)立体相机即使在灯光缺失时也能提供强度和深度,成为低光和不亮环境下机器人的替代品. 然而,他们的投影仪也向每个IR框架投影密集点图案. 由于一个点的图像位置跟随它降落在表面的深度而不是相机运动,一个锁定在图案上的特征跟踪器可以在相机行驶数米时报告几乎没有移动. 我们呈现的是 AERIS-SLAM, 一个稀疏的IR深度SLAM系统, 它去除投影器的反应 形态开口 并跟踪场景边界。 在六个Vicon引用的室内录音中,未经修改的ORB-SLAM3停留在原始IR上,然而没有检测到任何超过7.9至26.4m路径的运动,而AERIS-SLAM跟踪每个帧的绝对轨迹误差最小. 组件测试表明,单是抑制模式是不够的,相互关联的残余和方向加权是跟踪的可靠因素。"
+    },
+    {
+      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "content": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure. We further propose TouchCompass, a hierarchical visuo-tactile world action modeling paradigm that closes the tactile feedback loop at both the execution and prediction levels. Specifically, touch is integrated across three timescales. A slow visuo-tactile world action model jointly predicts future visual observations, tactile signals, and actions. A fast module corrects current actions with live touch. An intermediate module aggregates live touch and the resulting corrections into an Interaction State that modulates the ongoing denoising of the next chunk. In real-world experiments, TouchCompass achieves an average task score of 73.75, outperforming the strongest baseline by 23 points, and additional pretraining on TouchAtlas further raises it to 79.75. Experiments show robustness to contact perturbations, as well as generalization to unseen objects and initial positions. Project Page (Data, Code & Models): https://bl9cksheep.github.io/touch-in-the-loop/",
+      "published_at": "2026-12-08T17:13:06+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13532v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13532v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13532v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13532v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "接触圈中的触摸:联系-Rich操纵的等级Visuo-Tactile世界行动模式",
+      "content_zh": "我们引入了TouchAtlas,这是一个大型的视觉-tactile-language-action数据集,由32,081个跨105个任务和26个接触行为模式的多模式轨道组成,捕捉不同任务内部策略,在不同任务限制下共享接触行为,以及跨越成功,恢复,部分成功和失败的结果. 我们进一步提出TouchCompass,这是一种分级的相对于活性世界行动模式,它关闭了执行和预测两级的触觉反馈循环。 具体地说,触摸是跨越三个时间尺度的。 一个缓慢的Tuuo-actile世界行动模型共同预测未来视觉观测,触觉信号,和行动. 一个快速模块用活的触摸修正当前动作. 一个中间模块将活性触动和由此产生的修正组合成一个相互作用状态,以调节下一个块的持续去名。 在现实世界的实验中,TouchCompass的平均任务分数为73.75分,表现优于最强基线23分,在TouchAtlas上的额外预训进一步提升到79.75分. 实验显示出接触扰动的强性,以及通向看不见的物体和初始位置. 项目页面(数据、代码和模型):https://bl9ckheep.github.io/touch-in-the-loop/"
+    },
+    {
+      "title": "Hidden evaluation choices in high-resolution anomaly localization",
+      "content": "Fabric inspection cameras record frames thousands of pixels wide, while anomaly detectors take inputs of a few hundred pixels, so every system decides how to cut frames and what to fit the detector's memory bank on. We show that these choices change measured defect localization by amounts comparable to the choice of detector, and give cheap checks that expose them. The main case is RAW-FABRID, a whole-roll dataset that releases original frames, masks and crop positions. Its released crops leave 7.39% of the marked defect pixels outside every crop; restoring that coverage raised pixel average precision (AP) by 0.022 to 0.032 for three detectors, on each of seven held-out rolls. Cutting frames into 256-pixel tiles lowered the AP of a Wide-ResNet-50 PatchCore-style detector by 0.024 (95% interval 0.016 to 0.035), on every roll and across five bank refits; the loss concentrated where tile edges crossed defects and fell to 0.010 with 512-pixel tiles. On 21 OLP fabric categories, tiling lowered AP by 0.011 on average, on 17 of 21 fabrics (interval including zero). Fitting each pipeline's bank on its own layout removed a DINOv2 detector's apparent tiling gain of about 0.2 AP, and the remaining difference changed sign with how the bank was built. Tiling saved time only for DINOv2; for Wide-ResNet-50 it took as long or 10% longer. On AITEX and TSFabrics the effect was small or unstable. We provide a label-only coverage audit, rules for when to tile, and a reporting checklist for crop, tiling and memory-bank choices.",
+      "published_at": "2026-12-08T17:09:40+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13523v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13523v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13523v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13523v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "高分辨率异常地方化中隐藏的评价选择",
+      "content_zh": "Fabric检查相机记录了数千像素宽的帧,而异常探测器则吸收了几百像素的输入,因此每个系统都决定如何剪切帧以及安装什么来配合探测器的内存库. 我们显示,这些选择改变了以与探测器选择量相当的量来衡量缺陷的本地化,并给予暴露它们的廉价检查. 主要案例是RAW-FABRID,这是一个全卷数据集,发布原始帧,面具和作物位置. 其释放的作物将标记的缺陷像素的7.39%留在每个作物之外;恢复这种覆盖使三个探测器的像素平均精度提高0.022至0.032,在七个被搁置的滚盘上各提高。 将框架切成256-像素瓦片将宽-ResNet-50 帕奇Core型探测器的AP降低0.024(95%间隔0.016至0.035),每卷和跨越5个银行折叠;损失集中在瓦片边缘跨越缺陷的地方,并用512-像素瓦片下降到0.010。 在21个OLP织物类别中,在21个织物中的17个织物(中间包括0个),板块平均将AP降低了0.011. 将每条输油管的银行按自己的布局装配起来,消除了一台DINOv2探测器的明显的悬浮增益约0.2AP,剩下的差值随着银行的建造方式而改变标志. 倾斜只为DINOv2节省了时间;对于Wide-ResNet-50来说,需要更长或10%的时间. 在AITEX和TSFabrics上,效果很小或不稳定. 我们提供只贴标签的覆盖面审计、瓦片何时铺设的规则,以及作物、板块和内存库选择的报告清单。"
+    },
+    {
+      "title": "What Memory Do World Models Need?",
+      "content": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them uniformly increases computational cost and can create competition for attention between overlapping representations of the same history. We therefore propose AptMem, an Adaptive Memory scheme that tailors each attention head's history using long-range summaries, visual detail, or both. In AptMem, the Summary Codec learns a compact key-value (KV) summary of long-range context, while the Exemplar Selector retains representative original KV entries for visual detail. At each attention computation, each head reads its assigned memory form -- exemplars, summaries, or both -- allowing different heads to draw on these complementary forms of history selectively. To select the memory structure for each attention head, we propose Response-based Head Allocation alongside Summary Codec training. For each head, we measure how exemplar-only, summary-only, and joint memory change its attention response relative to full history. These response errors and each memory form's KV storage guide candidate assignments, evaluated using whole-model response error and video quality with the backbone frozen. On WBench, AptMem achieves higher aggregate quality than the evaluated memory-reduction baselines and comparable quality to full-history KV. Separate profiling shows lower latency and peak GPU memory than full-history KV.",
+      "published_at": "2026-12-08T16:59:29+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13504v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13504v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13504v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13504v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "世界模特儿需要什么记忆?",
+      "content_zh": "互动视频世界模型必须在重访时保留场景的外观和空间布局. 这需要更早的视觉信息,但保留不断增长的历史越来越昂贵. 为了降低这一成本,所学的内存压缩将长距离上下文压缩成紧凑的状态,但可能失去精细的细节和空间一致性. 无培训历史选择保留了详细的观察结果,但可能会丢弃以后重新审视所需的信息。 这些战略具有互补优势:分别是长期总结和详细观察。 然而,将它们结合起来,将统一地增加计算成本,并可能在相同历史的重叠表述之间引起注意的竞争。 因此,我们提出AptMem,一种适应性记忆计划,它通过远程摘要,视觉细节,或者两者兼而有之,来定制每个关注头的历史. 在AptMem中,Summer Codec学习了对远程上下文的紧凑密钥值(KV)摘要,而Exemplar选择器保留了具有代表性的原始KV条目进行视觉细节. 在每次注意力计算时,每个头都会读取其指定的内存形式——例,摘要,或两者兼有——让不同的头有选择地借鉴这些互补的历史形式. 为了选择每个关注头的内存结构,我们提议在进行简要编解码培训的同时进行基于反应的头分配。 对于每个头,我们测量了仅以实例为例,只以摘要为例,而联合内存如何改变相对于完整历史的注意力响应. 这些响应错误和每个内存表的KV存储指南候选任务,使用全模型响应错误和视频质量与主干冻结进行评价. 在WBench上,AptMem实现的总质量高于被评价的内存减速基线,并具有与全史KV相当的质量. 单独的剖面显示比全史KV更低纬度和高峰GPU内存."
+    },
+    {
+      "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
+      "content": "Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-view renders often lack fine details that the nearby input views clearly capture. Many render enhancers rely on generative priors that are prone to hallucinations, and those that use the input views locate details by image matching or near a single depth per pixel, which can be unreliable where the reconstruction is inaccurate. Our key insight is that even there, the Gaussians tell us where to look in the input views: along each target ray, their compositing weights define a distribution over candidate depths that carries more information than any single depth. Building on this, we introduce Sample&Fuse, a single-pass, feed-forward enhancer that (1) samples the input views at several depths drawn from this distribution and (2) learns, for each target pixel, how to fuse the sampled colors with the render. Sample&Fuse achieves the highest PSNR among evaluated enhancers on the same renders. A single network trained on renders from one feed-forward model improves unseen backbones without retraining, reducing LPIPS by 38% on average at six input views. It transfers zero-shot to new datasets and 4K renders.",
+      "published_at": "2026-12-08T16:56:08+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13496v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13496v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13496v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13496v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "样本 & Fuse: 增强种子前置 3D 高斯式镀层带Per-Ray深度分配器",
+      "content_zh": "Feed-forward 3D Gaussian Splating(3DGS)在单传中从几个输入图像中重建一个场景,但其小说视角往往缺乏精细的细节,附近输入视图清楚地捕捉到这些细节. 许多渲染增强器依赖于容易产生幻觉的基因前兆,而那些使用输入视图的人通过图像匹配或接近每个像素的单个深度来定位细节,如果重建不准确,则可能不可靠. 我们的关键洞察力是,即使在那里,高斯人告诉我们在输入视图中该看哪里:在每一个目标射线上,他们的堆积重量定义了在候选深度上的分布,它携带的信息比任何单一深度都要多. 在此基础上,我们引入了Sample&Fuse,一种单通道、向导增强器,它 (1) 从这种分布中抽取若干深度的输入视图样本; (2) 学习每个目标像素如何将所抽取的颜色与渲染物结合。 样本 & Fuse 在同一成份上,在经过评价的增强器中实现了最高的PSNR 。 接受过培训的单一网络从一个向导模式中改进了看不见的骨干,而没有再培训,平均将平均38%的LPIPS减少6个输入视图。 它向新数据集传输零镜头和4K制式."
+    },
+    {
+      "title": "MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks",
+      "content": "Previous research on lightweight models has primarily focused on CNNs and Transformers, while state-space models have recently attracted attention for their linear computational complexity. However, existing lightweight Mamba-based models often exhibit limited inference throughput despite their low FLOPs. We present MobileMambaV2, a family of visual backbones that scale from lightweight to larger models. Our work revisits MobileMamba's Multi-Receptive Field Feature Interaction (MRFFI) module by systematically comparing local and global operators. The resulting MRFFI2 combines window attention and wavelet-enhanced Mamba2 to capture local interactions and long-range dependencies. Building on this module, we adopt a joint scaling strategy for network width, depth, and input resolution. We further investigate DINOv3 feature distillation as an alternative to classification pretraining. Extensive experiments on image classification, dense prediction, and robotic manipulation demonstrate MobileMambaV2's versatility. On ImageNet-1K, MobileMambaV2-S6/B1/B4 gain +0.3/+0.3/+0.2$\\uparrow$ in Top-1 over their MobileMamba counterparts. At larger scales, MobileMambaV2-L3 matches ConvNeXt-L at 84.3 Top-1 with 1.68$\\times$ the throughput. When employing DINOv3 distillation, MobileMambaV2-B improves Mask R-CNN bAP by +0.9$\\uparrow$ over MobileMamba-B1. For robotic manipulation on Meta-World, the distilled L1 model reaches a success rate of 85.3, surpassing VMamba-T by +7.8$\\uparrow$. Code is available at: https://github.com/ssj9596/MobileMambaV2.",
+      "published_at": "2026-12-08T16:53:08+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13492v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13492v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13492v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13492v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "MobileMambaV2:放大多受体视觉Mamba网络",
+      "content_zh": "之前对轻量级模型的研究主要集中在CNN和变形器上,而状态-空间模型最近因其线性计算的复杂性而引起了关注. 然而,现有的基于Mamba的轻量级模型,尽管其FLOP低,但往往表现出有限的推论吞吐量。 我们介绍MobileMambaV2, 一个视觉骨干家族, 从轻量级到更大的型号。 我们的工作是通过系统比较当地和全球运营商来重新审视MobileMamba的多受域特性互动模块。 由此产生的MRFFFI2结合了窗口注意力和波形增强的Mamba2,以捕捉局部相互作用和远程依赖. 在这个模块的基础上,我们采取了网络宽度、深度和输入分辨率的联合比例化战略。 我们进一步调查DINOv3特性蒸馏,作为分类前训练的替代品。 关于图像分类,密集预测,和机器人操纵的广泛实验证明了MobileMambaV2的多功能性. 在ImageNet-1K上,MobileMambaV2-S6/B1/B4比其MobileMamba对等机型在Top-1上获得+0.3/+0.3/+0.2$\\uparrow$. 在较大的尺度上,MobileMambaV2-L3将ConvNEXt-L比对84.3 Top-1,吞吐量为1.68美元\\times$. 在使用DINOv3蒸馏时,MobileMambaV2-B将Mask R-CNN bAP比MobileMamba-B1改进为+0.9美元/升元. 对于Meta-World上的机器人操纵,蒸馏的L1模型成功率达到85.3,超过VMamba-T的+7.8美元\\uparrow$. 代码见:https://github.com/ssj9596/MobileMambaV2。"
+    },
+    {
+      "title": "Robust, Then Precise: Making Video Models Great Point Trackers",
+      "content": "Video models can now generate remarkably complex motion and plausible dynamic scenes, yet such motion remains surprisingly difficult for current trackers. Trackers built on video models even lag behind the strongest conventional methods. We demonstrate that adapting pretrained video diffusion models to reason directly about point correspondences exposes their motion understanding better than using them as feature extractors. The resulting trackers establish robust global correspondences even under challenging motion, but lack pixel-level precision. We leverage this strong coarse localization by decomposing tracking into global trajectory prediction and lightweight local refinement. By combining the complementary strengths of video models for robust global correspondence and conventional tracking components for precise local matching, we translate coarse localization into fine spatial precision. Both stages are trained solely on synthetic videos. We validate our approach with Wan and Cosmos backbones. The resulting Video-Model Tracker (VimoTracker) improves mean PCK over the strongest prior method by 7.6 percentage points on challenging real-world benchmarks and 2.1 points on TAP-Vid, setting a new state of the art in both benchmark groups. We distill these capabilities into a student with over 10x fewer parameters that runs at approximately 80 fps on a single RTX 4090 and still outperforms every prior tracker in mean PCK across both groups, significantly advancing the accuracy-throughput Pareto front.",
+      "published_at": "2026-12-08T16:28:47+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13468v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13468v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13468v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13468v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "强势,然后精确:制作视频模型大点跟踪器",
+      "content_zh": "视频模型现在可以产生非常复杂的运动和可能存在的动态场景,然而对于目前的追踪者来说,这种运动仍然令人惊讶地困难. 以视频模型为基础的跟踪器甚至落后于最强的传统方法。 我们证明,通过调整预先训练的视频传播模型来直接解释点通信,比使用它们作为特性提取器更能暴露它们的运动理解. 由此形成的跟踪器甚至在挑战运动下建立强大的全球通信,但缺乏像素级的精确度. 我们利用这种强粗的局部化 将追踪分解为全球轨迹预测和轻量级的局部改进 通过结合视频模型的互补优势,为强大的全球通信与常规跟踪组件进行精确局部匹配,我们把粗细本地化转化为精细的空间精度. 这两个阶段只接受合成视频培训。 我们用Wan和Cosmos的骨干来验证我们的方法。 由此产生的视频-模型跟踪器(VimoTracker)比以往最强的方法改进了7.6个百分点的PCK挑战现实世界基准和2.1个百分点的TAP-Vid,为两个基准组设定了新的技术水平。 我们把这些能力提炼成一个学生, 参数减少10x以上, 在一个单个RTX 4090上运行大约80英尺, 并且仍然超过每个先前的PCK平均跟踪器,"
+    },
+    {
+      "title": "Vision-language models as zero-shot annotators for animal pose estimation",
+      "content": "Manually labelling anatomical keypoints in video remains a major bottleneck in animal pose estimation. Recent work suggests that vision-language models (VLMs) can draft these labels from plain-text descriptions, yet it remains unclear which models are reliable, whether self-reported annotation confidence can flag errors for review and how well their labels train downstream pose models. Here we benchmarked 13 general-purpose VLMs on three datasets spanning interacting mice, mouse locomotion and wild mammals. Leading models, led by Gemini 4 Neon, performed as reliably as individual human annotators. On interacting mice, several models agreed more closely with the multi-annotator consensus than individual humans did. Top models also generalized across camera views and species. On complex scenes with occlusion, self-reported annotation confidence helped flag uncertain placements for selective human review. Furthermore, DeepLabCut models trained on unedited VLM labels performed on par with human-trained models on locomotion recordings, closely reproducing paw trajectories while diverging mainly on landmarks without sharp visual boundaries, such as points along the tail. At roughly 0.03 to 7 USD per 100 images, keypoint annotation by VLMs paired with selective human review offers a practical alternative to manual labelling from scratch. To support this workflow, we developed Keypoint Draft, an open-source tool that lets researchers describe keypoints in plain language, review proposed labels and export them for training in DeepLabCut or SLEAP.",
+      "published_at": "2026-12-08T16:23:00+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13460v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13460v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13460v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13460v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "作为动物姿势估计的零射线注释器的远景语言模型",
+      "content_zh": "手动给视频中的解剖关键点贴上标签仍然是动物姿势估计的一个主要瓶颈。 最近的工作表明,视觉语言模型(VLMs)能够从纯文本描述中起草这些标签,但是仍然不清楚哪些模型是可靠的,自报的注解自信是否可以标出错误以供审查,以及它们的标签在下游训练中如何塑造模型。 在这里,我们对13个通用的VLM进行了基准测试,这些数据集涉及相互作用的小鼠、小鼠运动和野生哺乳动物。 由双子座4 Neon(双子座4)为首的领先模型,其性能和个体人类注释者一样可靠. 关于相互作用的小鼠,一些模型比个别人类更接近于多注释者的共识。 顶级模型也泛泛跨镜头视图和物种. 在有隔离的复杂场景中,自报的注解信心帮助标出不确定的位置,供选择性的人类审查. 此外,DeepLab公司还负责: 剪切在未经编辑的VLM标签上接受过训练的模型,这些模型与在运动录音上接受人类训练的模型一样,密切地复制爪子轨迹,同时主要在没有尖锐视觉界限的地标上出现分歧,例如沿尾部的点。 每100幅图像大约为0.03至7美元,由VLMs配对的键点注释与有选择性的人类审查提供了从头到尾人工标记的实用替代方法。 为了支持这个工作流程,我们开发了Keypoint Draft,这是一个开源工具,让研究人员用简单的语言描述关键点,审查提议的标签并导出,用于DeepLabCut或SLEAP的培训."
+    },
+    {
+      "title": "ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes",
+      "content": "We introduce ALiBi-Bench to evaluate an underexplored capability in video understanding: composing spatial and temporal evidence to retrieve all qualifying activity occurrences in city-scale videos. We formalize this task as compositional geo-temporal grounding, which requires resolving spatial references, reasoning over related events and states to determine which occurrences qualify, and retrieving all activity occurrences that satisfy these conditions. Given a video, a map, and a query, a model returns every time interval in which the queried activity satisfies the specified conditions. ALiBi-Bench comprises 3,509 queries over 457 city-scale videos totaling 69.0 hours, and 79.7\\% of the queries require reasoning about the road network or across different locations. To better distinguish the capabilities of current multimodal large language models (MLLMs) and expose their limitations, we propose failure-driven iterative refinement for meta-harness-based query generation (FiRM). FiRM grounds queries in a 4D scene graph and a map and refines reusable generation procedures through evidence checks and solver failures, which yields harder queries with fewer invalid cases. Even the two strongest MLLMs, Claude Fable 5.2 and GPT-6 Astra, return all qualifying intervals with temporal IoU of at least 0.5 and no extra intervals for only 48.2\\% and 40.2\\% of queries, respectively, compared with 89.0\\% for human annotators. Our analysis shows that accuracy falls when a query relates different locations, and the drop is largest when a temporal selection depends on this geographic reference. Models also locate a referred activity far more often than they select the occurrences that satisfy an event-defined window, and accuracy further decreases with more reasoning steps. These findings indicate that current MLLMs struggle to compose geographic and temporal evidence.",
+      "published_at": "2026-12-08T16:19:20+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13455v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13455v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13455v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13455v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "Alibi-Bench:与活动挂钩的城市地貌地貌地貌地貌地貌地貌地貌地貌地貌地貌定位基准",
+      "content_zh": "我们介绍Alibi-Bench来评价在视频理解方面未充分挖掘的能力:收集空间和时间证据,以检索城市范围视频中的所有合格活动。 我们正式确定这项任务是构成性的地时定位,这需要解决空间参考、相关事件的推理和状态,以确定哪些事件符合条件,并检索符合这些条件的所有活动事件。 在视频、地图和查询中,一个模型每一次返回一个被询问的活动满足指定条件的时间间隔。 Alibi-Bench包含超过457个城市范围视频的3,509个查询,共计69.0小时,79.7+%的查询需要对道路网络或不同地点进行推理。 为了更好地区分当前多式联运大语言模型(MLLMs)的能力并暴露其局限性,我们提议对基于元harness的查询生成(FIRM)进行故障驱动迭代改进. FirM在4D场景图和地图中解析查询,并通过证据检查和解析器故障来完善可重复使用的生成程序,从而产生更困难的查询,减少无效案件. 即使两个最强的MLLMs,Claude Fable 5.2和GPT-6 Astra,都返回所有合格间隔,时间IoU至少为0.5,而只有48.2\\%和40.2\\%的查询没有额外间隔,相比之下,人类注释者为89.0\\%. 我们的分析表明,当查询涉及不同地点时,准确性下降,当时间选择取决于这一地理参照时,下降幅度最大。 模型也比选择满足事件定义窗口的发生次数要频繁得多地定位被提及的活动,准确性随着更多的推理步骤而进一步降低. 这些调查结果表明,目前的MLLMs难以构成地理和时间证据。"
+    },
+    {
+      "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+      "content": "Hybrid attention bounds the growing key-value cache in autoregressive video generation, yet adapting pretrained models without training from scratch hinges on two challenges: (\\textbf{i}) aligning compact memory updates with chunk-wise generation, and (\\textbf{ii}) selecting which layers to replace without compounding errors across depth. We propose \\textbf{Video Hybrid Attention (VHA)}, which pairs an overlapping local softmax window with joint multi-frame memory updates. Rather than updating memory frame by frame, VHA constrains a shared-prior state jointly across correlated outgoing frames via a single linear solve, removing sequential write-order dependence while preserving temporal position. To select replacement layers under an exact budget, we introduce \\textbf{Discrete Layer Selection (DLS)}, which optimizes discrete layer sets through full-network feature alignment to capture cross-layer interactions rather than scoring layers in isolation. Combined with three-stage distillation, VHA and DLS preserve teacher quality at 50\\% replacement on VBench Short and Long, while a nominal 75\\% budget achieves a 2.14$\\times$ speedup and 51.7\\% peak memory reduction at 921 frames alongside a 4.19$\\times$ faster layer selection.",
+      "published_at": "2026-12-08T16:05:38+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13428v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13428v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13428v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13428v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "提高高效自动视频生成的混合关注度",
+      "content_zh": "混合注意力将自动递归视频生成中日益增长的密钥-值缓存捆绑起来,然而不从零开始调整预先训练的模型则取决于两个挑战:(\\textbf{i}) 将紧凑的内存更新与块形生成对齐,以及 (\\textbf{ii}) 选择哪个层来替换,而不将错误复合到整个深度. 我们提议\\textbf{VideoHybrid attention(VHA)},它将一个重叠的本地软max窗口与联合多帧内存更新对齐. VHA与其按帧更新内存框架,不如通过单一线性解析,在互联互通的帧之间共同约束共享前置状态,在保留时间位置的同时去除顺序书写顺序依赖. 要在精确的预算下选择替换层,我们引入\\textbf{Discrete Layer Setch (DLS)},通过全网络特征对齐来优化离散层集,以捕捉跨层的相互作用,而不是孤立地评分层. VHA和DLS与三级蒸馏结合,在V Bench Short和Long上将教师质量保持在50++替换,而名义上75++的预算则实现了2.14美元\\时间的加速和51.7++峰值的内存减少,与4.19美元\\时间的更快层选择并列."
+    },
+    {
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "content": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $τ$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+      "published_at": "2026-12-08T18:56:50+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13684v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13684v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13684v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13684v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "AmphionLive:一个开源全双倍语音交互代理",
+      "content_zh": "我们引入了AmphionLive, 一个开源的全复式语音交互代理, 释放数据,模型, 和一个活的代理机。 遵循交互模型范式,AmphionLive用同步后端的LLM代理对一个快速的,总开口的前端,处理直接的谈话和工具呼叫,同时让用户听到进展,中断,或引导进行中的任务. 我们的数据和模型处理互开的语音和打出或粘贴的文本,包括代码、准确的识别符号和中调校。 埃米莉亚·杜普利克斯提供 55.8k 创造了多语种双渠道对话小时。 据我们所知,它是第一个与同步代表团互动模式的公文集。 我们的AmphionLive-1.0套间(1.7B, 4B, 和9B)通过轻量级的单节点LORA训练,将公共文本LLMs改编成一个智商-塔尔克前端,每80 ms就做一个转弯和突袭的决定,让发言,工具呼叫,并同时实时监听. 在Full-Duplex-Bench v1.0、v1.5和v3之间,$/$-Voice、Voice Bench和OpenAudio Bench, AmphionLive-1.0-9B通过自然旋转提供低潜力,并评价了工具使用方面的开放性全潜力模型。 我们打开了数据集,模型, 和AmphionLive的代理绳带, 直接整合到 DeepSeek Harness, Pi, Claude Code, 和 Codex CLI中. 发布时间为https://github.com/AmphionTeam/AmphionLive,现场演示页面为https://ampphionlive.github.io."
+    },
+    {
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "content": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? In negotiation, under a strong reasoning judge, our rubric's scores cut held-out prediction error by 39.3% in the final quartile of the interaction. A generic natural-language-generation quality rubric, scored by the same judge, cuts it by 4.3%, and adds nothing beyond explicitly stated agreements and refusals, where ours still does. The behaviors our rubric scores predict success early in the interaction and failure late, an effect that whole-conversation scoring averages away. Human raters applying the same rubric agree with a lower-cost judge as closely as they agree with each other, and their scores predict the decisions comparably. With only the rubric swapped, the instrument transfers to persuasion for charitable donation, where the outcome is a human's decision to donate, cutting prediction error by 27.0% in the final quartile while the generic rubric under that same judge does no better than the base rate. The instrument gives developers behavior-level feedback and researchers a measure of how an agent's behavior relates to the decisions people make.",
+      "published_at": "2026-12-08T18:53:15+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13673v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13673v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13673v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13673v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "衡量AI代理商如何坚持和谈判:战略对话成果审查进程评价",
+      "content_zh": "AI系统在人们的决定中越来越多地扮演社会角色:他们代表个人进行说服,谈判和采取行动. 衡量这种制度对决定的影响是研究它是否支持或利用一个人的机构的先决条件。 大语言模型(LLM)评委可以对行为进行评分,但与人类评分员的一致,他们的标准验证表明评委作为评分员的评分会,而不是评分对应实际结果. 我们问,仅凭一个简单的测试,记录的结果可以确定这样一个法官:鉴于一个理论基础,一个LLM法官的答复级别和轨迹级别分数是否预测在互动的每个阶段的最后决定? 在商谈中,在一个强大的推理判断下, 我们的分数在互动的最后四分位数中 将搁置的预测误差削减了39.3%。 一个通用的自然语言生成质量主题, 同一法官得分, 削减了4.3%, 行为让我们的标分 预测成功 早期在互动和失败 晚, 影响 整个对话 评分平均。 采用同一标的的人类评分者同意费用较低的法官的意见,就像他们彼此同意一样,他们的评分可以比较地预测决定。 仅交换了标点,仪器就转移到了慈善捐赠的劝说上,结果是人类决定捐献,将最终四分位数的预测误差减少了27.0%,而同一位法官的通用标点数并不比基准率好。 该仪器使开发者行为层面的反馈和研究人员能够衡量一个代理人的行为如何与人们的决策相关联."
+    },
+    {
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "content": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against the models' own answers. From each model's final layer, we extract one hidden state after the premise, the hypothesis, and at the last token of the prompt. A linear probe is trained on 4,000 balanced training examples to predict the label. On the test set, hypothesis-end balanced accuracy is 91.2% for Llama-3.1-8B-Instruct and 88.3% for Qwen2.5-7B-Instruct. Both results exceed the performance of the models' behavioral answers. Llama itself predicts No for every test item (50.0% balanced accuracy), providing a dissociation between the behavior and the representation. This is also seen with Qwen, as its answers are near chance (53%, 95% interval 50.6-55.4%). These findings show that the answer is available to a linear decoder in both models, even when it is not reflected in their answers.",
+      "published_at": "2026-12-08T18:46:57+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13667v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13667v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13667v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13667v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "即使模型行为软弱,正确的因果答案也可以解码吗?",
+      "content_zh": "语言模型是否包含对一个因果问题的正确答案的表示,即使它没有给出这种答案? 研究表明,一个模型编码信息的隐藏状态,该模型不一定输出. 我们在Corr2Cause基准上测试了两个指示调试模型的这一缺口,通过比较哪些线性探测器能够从隐藏状态中恢复出来,与模型自己的答案相比. 从每个模型的最后一层中,我们从前提,假说,以及提示的最后一个符号中提取一个隐藏状态. 线性探测器在4000个均衡训练实例上接受了训练,以预测标签. 在测试集中,假想端平衡精度为91.2%的Llama-3.1-8B-Instruct,88.3%的Quen2.5-7B-Instruct. 这两个结果都超过了模型行为答案的性能. 拉玛自己预测 每个测试项目(50.0%的平衡精确度)均无,提供了行为和表现之间的脱节. Quen也反映了这一点,因为它的答案几乎是偶然的(53%,95%间隔50.6-55.4%)。 这些调查结果表明,两种模型中的线性解码器都可以得到答案,即使答案没有反映."
+    },
+    {
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "content": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder automated information extraction. To address this, we developed a schema-based, LLM-driven WM extraction framework featuring a harmonized tract vocabulary derived from atlases, pipelines (e.g., TractSeg), and biomedical ontologies (Uberon, SNOMED CT). Evaluated on a manually annotated dataset of PubMed articles on dementia, our framework significantly improved tract extraction F1 scores by up to 18% across four of five LLMs (all q < 0.001). This demonstrates that vocabulary-guided LLM extraction can scale WM research synthesis, advancing large-scale meta-analysis.",
+      "published_at": "2026-12-08T18:40:24+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13658v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13658v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13658v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13658v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "白物质文献自动元分析标准化计划",
+      "content_zh": "皮层区域之间的协调通信依赖于白物质(WM)的结构连通性,白物质构成人类大脑体积的一半,对理解发育,衰老,疾病至关重要. 在传播磁共振磁共振和传道学方面的进展使得人们可以对主要的磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振磁共振计磁共振磁共振磁共振磁共振磁共振磁共振磁共振 然而,文献的迅速增长和缺乏标准化报告妨碍了信息自动提取。 为了解决这一问题,我们开发了一个基于计划、LLM驱动的WM提取框架,其特点是从地图集、管道(如TractSeg)和生物医学本体学(Uberon,SNOMED CT)中得出的统一道词汇。 对PubMed关于痴呆症的文章的手动附加说明的数据集进行评估后,我们的框架大大改进了五个LLM(所有q < 0.001)中四个的道提取F1分数,提高了18%。 这表明词汇制导的LLM提取可以规模化WM研究合成,推进大规模元分析."
+    },
+    {
+      "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+      "content": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet published studies mostly present scores as a property of the text. As Perspective shuts down at the end of 2026 and researchers move to other instruments, we ask under which conditions published results can still be validated. We argue that a score must be identifiable (named at the version, checkpoint, or query date) and reproducible (obtainable again, or archived with its text) before its validity can be assessed. We test these conditions in three studies. First, a census of 8,215 papers with 21,729 instrument uses shows that only 11.3% of uses are identifiable and 6.8% also report the configuration needed to reproduce them; excluding in-house models, only 24% are identifiable. Second, rescoring 52 datasets with archived scores shows that proprietary instruments drift without having a version (Perspective's German scores fell by 0.32 since 2024) and that instruments hardly separate the constructs they claim to measure. Third, a survey of 177 authors shows that most recorded instrument versions but did not report them, only 37% can still reproduce their own measurements, 53% assume scores from the same instrument are comparable over time, and 23% knew of Perspective's shutdown. These findings inform ToxTrace, a reporting schema that links every score to its instrument, version or query date, configuration, and construct, and converts to existing evaluation metadata formats. We release 386 million scores on 17 million texts from 520 datasets in this schema. We discuss the results in light of AI evaluation validity, claims of measurement universality, and corporate power over evaluation infrastructure.",
+      "published_at": "2026-12-08T18:12:27+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13623v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13623v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13623v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13623v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "毒性的误差:大多数公布的得分无法识别、复制或验证",
+      "content_zh": "研究人员越来越多地使用来自Perspect API的自动毒性分数,温和端点,守护模型,开放分类器,以及LLM判断器来评价语言模型和测量有害的语音. 每个分数取决于一个工具,其版本及其配置,然而所发表的研究大多将分数作为文本的属性. 随着\"视角\"于2026年底关闭,研究者转向其他仪器,我们询问在哪些条件下公布的结果仍然可以验证. 我们主张,在评估某一分数的有效性之前,该分数必须是可识别的(在版本、检查站或查询日期上命名)和可复制的(可再次获得,或用文本存档)。 我们在三个研究中测试这些条件. 首先,对8,215份文件的普查显示,只有11.3%的用途是可识别的,6.8%还报告了复制所需的配置;不包括内部模型,只有24%可以识别。 第二,用存档分数重新评分的52个数据集显示,专有仪器漂移时没有版本(Perspective的德语分数自2024年以来下降了0.32),仪器几乎无法区分它们声称测量的构造. 第三,对177位作者的调查显示,大多数记录的仪器版本虽然没有上报,但只有37%仍然可以复制自己的测量数据,53%假设同一仪器的分数随时间推移具有可比性,23%的人知道Perspect的关闭. 这些结果为ToxTrace提供了信息,这是一个报告计划,它将每个分数与它的仪器、版本或查询日期、配置和构造联系起来,并转换成现有的评价元数据格式。 我们从这个计划里的520个数据集 发布了3亿8千6百万个文本 我们根据AI评价的有效性、衡量普遍性的主张以及企业对评价基础设施的权力来讨论结果。"
+    },
+    {
+      "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+      "content": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages. On every benchmark we used, it leaks less than GLiNER2 and at most half as much as OpenAI privacy-filter, including on Gretel multilingual and on nor-check, a new Norwegian benchmark. It is not best everywhere: bardsai v3 wins on Gretel English, its own training distribution, and all benchmarks are synthetic. We describe a fair evaluation protocol, report paired confidence intervals, and show where Heimdal still loses.",
+      "published_at": "2026-12-08T18:04:59+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13614v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13614v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13614v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13614v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "海姆达尔:一个超越OpenAI隐私过滤器和GLINER2的PII面具模型",
+      "content_zh": "我们提出Bineric Heimdal,一种在文本达到任何LLM之前在文本中遮掩个人数据(PII)的模型,并将真实值放回答案中,用25种欧洲语言。 在REDACT上,一个第三方基准,以其13种欧洲语言,海姆达尔留下了7.9%的个人数据字符可见,而GLINER2为12.9%,OpenAI隐私过滤器为16.0%,它是我们在13种语言中每一种测试过的所有6种模型中最低的. 在使用的每一个基准上,它都漏出不到GLinER2, 最多是OpenAI隐私过滤器的一半, 并非无处不在:bardsai v3在Gretel英语上获胜, 我们描述一个公平的评估协议,报告对接的置信间隔,并显示海姆达尔仍然失去的地方."
+    },
+    {
+      "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+      "content": "Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not necessarily preclude a correct answer along another. A phrase-level reachability analysis on Dream shows that the reference answer remains latently reachable for 15.04\\% of default errors on SimpleQA at a candidate depth of 20. However, we observe a temporal asymmetry: factual errors are easier to detect late in denoising, when corrective interventions have already become less effective.\n  Motivated by these findings, we formulate hallucination mitigation as a selective trajectory search problem and introduce ReTrace, a framework that uses late-stage evidence from previous trajectories to guide early interventions in subsequent runs. ReTrace reassesses alternative trajectories without access to gold answers and uses Learn Then Test (LTT) to select search policies under constraints on detection misses among recoverable errors and harm to originally correct answers. On SimpleQA with Dream, ReTrace corrects 60 default errors while damaging only two correct responses, raising accuracy from 2.66\\% to 9.35\\%. Experiments across multiple dLLM backbones and factual question answering benchmarks demonstrate the potential of trajectory search for hallucination mitigation without updating backbone parameters or accessing external knowledge at inference time.",
+      "published_at": "2026-12-08T17:48:11+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13589v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13589v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13589v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13589v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "Not all Errors Are Final: 迷幻缓解作为扩散语言模型中的轨迹搜索",
+      "content_zh": "扩散大语言模型(dLLMs)通过迭代解析生成答案,在这种解析中,沿着一个轨迹的错误答案并不一定排除沿着另一个轨迹正确的答案. Dream上的短语级可达性分析显示,对于SimpleQA上15.04QX的默认误差,参考答案在候选深度为20. 然而,我们观察到时间上的不对称:在纠正性干预已经变得不那么有效的时候,事实错误更容易在迟到时发现。\n以这些发现为动力,我们把幻觉减缓作为一个选择性的轨迹搜索问题,并引入了ReTrace,这个框架利用了之前的轨迹的后期证据来指导早期的干预后续运行. ReTrace重新评估了无法获取黄金答案的替代轨迹,并使用Learn Then Test(LTT)在检测缺失可恢复错误和伤害原正确答案的限制下选择搜索政策. 在SimpleQA with Dream上,ReTrace纠正了60个默认错误,同时只损坏两个正确的响应,将精度从2.66\\%提高到9.35\\%. 跨越多个 dLLM 主干线和事实问题回答基准的实验表明,在不更新主干参数或在推论时获取外部知识的情况下,寻找减缓幻觉的轨迹具有潜力。"
+    },
+    {
+      "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+      "content": "Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks down for many real-world professional tasks, where success is qualitative, implicit, and difficult to verify. In this paper, we study whether skill evolution can succeed in this non-verifiable setting. We adapt SkillOpt into SkillOpt-GDP, a fully reference-free pipeline that uses LLMs to critique trajectories, generate skills, and validate proposed updates without ground-truth verifiers or rubrics. On GDPval, SkillOpt-GDP improves weighted rubric scores by up to 5.0 absolute points, with learned skills transferring to unseen JobBench tasks for gains of up to 4.3 points. To understand when skill evolution succeeds, we introduce GDPJudgeBench, a diagnostic benchmark for trajectory critique and validation. Our analysis shows that critique quality determines the usefulness of candidate skill updates, and validation determines whether the updates are retained correctly. In short, our results establish the feasibility of reference-free skill evolution while identifying LLM self-verification as a key bottleneck for scalable agent self-evolution.",
+      "published_at": "2026-12-08T17:45:43+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13587v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13587v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13587v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13587v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "专业工作无参考性技能自演",
+      "content_zh": "基于技能的自我进化为代理商学习经验提供了一种很有希望的方法,但现有方法主要依靠外部核查者来识别成功和失败的轨迹. 这种假设对于许多现实世界的专业任务来说是破灭的,其中的成功是质的,隐含的,难以核实. 在本文中,我们研究在这种不可核实的环境下,技能演化能否成功. 我们把SkillOpt改编成SkillOpt-GDP,这是一条完全无参考的管道,它使用LLMs来批评轨迹,生成技能,并验证拟议的更新,而无需地面真实的验证器或数字。 关于国内生产总值,Skill Opt-GDP将加权分数提高5.0的绝对分数,将学到的技能转移到看不见的Job Bench任务上,收益最高可达4.3分. 为了了解技能演进何时成功,我们引入了GDP法官Bench,这是用于轨道批评和验证的诊断基准。 我们的分析显示,批评的质量决定了候选人技能更新的有用性,验证则决定更新是否被正确保留. 简言之,我们的成果确立了无参考技能演变的可行性,同时将LLM自我验证确定为可伸缩剂自我演变的关键瓶颈."
+    },
+    {
+      "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings",
+      "content": "The number of parameters an LLM can hold is limited by the memory capacity of the accelerators it runs on. Structures that allow parameters to be off-loaded from accelerator memory are thus valuable and have been extensively studied. Among these, the work on adding embeddings to modern LLM architectures has reached production models. Here we introduce N-gram PLE, a per-layer embedding that indexes its tables by local n-grams and reads them through per-layer, context-dependent gates. We show that it is more scalable than prior solutions, raising the 11-task downstream average by 5.4 points over a dense 1B-parameter base model vs. only 0.7 points for an equally sized Engram module. On a 1B MoE model with 4B of tables, N-gram PLE raises the average by 3.5 points vs. 1.3 for Engram with the same table size. Controlled ablations show that three choices matter: reading the tables at many layers, gating them channel by channel with the hidden state, and keying them by n-grams. A prototype serving implementation suggests the tables can live on SSD: the table lookups overlap with the first layers of the forward pass and use only a small fraction of SSD bandwidth.",
+      "published_at": "2026-12-08T17:40:04+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13575v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13575v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13575v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13575v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "许多网站 富豪盖茨: 以 Per-Layer N- gram 嵌入方式放大 LLMS",
+      "content_zh": "LLM可以持有的参数数量受到它运行的加速器的内存能力的限制. 因此,允许从加速器内存中卸下参数的结构是有价值的,并进行了广泛的研究。 其中,在现代LLM架构中添加嵌入的工作已经达到了生产模式. 在这里,我们介绍N-gram PLE,一个每层嵌入,用本地n-gm来索引其表格,并通过每层,上下文依赖的门读取. 我们显示,它比以前的解决方案更可扩展,在密集的1B参数基模上将11任务下游平均值提高5.4点,而同样大小的Engram模块则只提高0.7点。 在带有4B表的1B MoE模型上,N-gram PLE将表大小相同的Engram的平均值提高了3.5点对1.3点. 受控浮点数显示,三个选择很重要:多层阅读表格,用隐藏状态的通道将表格与通道对齐,用n-gm按键. 一个服务执行的原型建议这些表格可以活在SSD上:表格的查看与前传的第一层重叠,只使用SSD带宽的一小部分."
+    },
+    {
+      "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization",
+      "content": "We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages. Specifically, we participate in the unconstrained track, which permits fine-tuning of pretrained models. Within this setting, we evaluate open-source decoder-only large language models (LLMs) using zero-shot and few-shot prompting, as well as LoRA-based fine-tuning approaches. Our submitted systems are based on Sarvam-30B and Gemma-3-12B, fine-tuned jointly across 12 translation directions using native scripts. Our team, WüNLP, secured first place in the unconstrained track, achieving the best performance across all 12 translation directions. The code for our experiments is publicly available at https://github.com/formallinguist/Icon_2026.",
+      "published_at": "2026-12-08T17:33:00+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13565v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13565v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13565v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13565v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "WüNLP at COILD-INDIC-MT 2026: 直接索引翻译的LORA-Tuned LLMs 和罗马化的成本",
+      "content_zh": "我们向COILD-INDIC-MT 2026共同任务提交我们的文件,该任务侧重于直接翻译6对印度语言,为资源不足的印度语言的机器翻译提供便利。 具体地说,我们参加了不受限制的轨道,从而可以对预先训练过的模型进行微调。 在这个设置中,我们评价开源解码器唯一的大语言模型(LLMs)使用零镜头和几镜头的提示,以及基于LORA的微调方法. 我们提交的系统以Sarvam-30B和Gemma-3-12B为基础,利用本地脚本对12个翻译方向进行了联合微调。 我们的WüNLP团队在不受限制的赛道上取得了第一名,取得了所有12个翻译方向的最佳成绩. 我们的实验代码可在https://github.com/formallinguist/Icon_2026上公开查阅。"
+    },
+    {
+      "title": "Training Language Models to Orchestrate Their Own Exploration",
+      "content": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining approaches already pursued earlier in the same CoT, rather than exploring new directions. We call this phenomenon exploration contraction. Multi-agent orchestration offers a promising way to sustain further exploration: an orchestrator explicitly reasons about which directions to explore, while separate agents execute these directions in parallel. However, we find that existing LLMs struggle to orchestrate exploration effectively. They often spend substantial compute solving problems themselves, propose redundant directions, and terminate exploration prematurely, and these pathologies do not reduce as we scale model size. Consequently, multi-agent orchestration with existing LLMs yields only minor improvements over simple CoTs. To address this, we introduce LOrE (Learning to Orchestrate Exploration), a two-stage procedure for training an orchestrator LLM to coordinate multi-agent exploration. We first midtrain the model on synthetic rollouts designed to instill effective orchestration behaviors. We then optimize the orchestrator via multi-turn RL, combining downstream task rewards with an exploration bonus. Our 9B and 27B orchestrators trained with LOrE sustain broader exploration and continue improving performance as test-time compute scales beyond 1M tokens on research-level benchmarks in computer science, mathematics, and the natural sciences.",
+      "published_at": "2026-12-08T17:24:48+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13552v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13552v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13552v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13552v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "培训语言模型以管弦乐团自己的探索",
+      "content_zh": "LLMs越来越有能力解决困难的问题,大部分进展都是通过思维链(COT)推理来计算测试时间。 然而,我们发现,随着生成的CoT的扩展,越来越多的计算用在了开发与精炼方法上,而不是探索新的方向。 我们称之为这种现象的探索收缩。 多代理管弦乐为维持进一步探索提供了一种有希望的方法:一个管弦乐手明确说明了要探索的方向,而单独的代理则同时执行这些方向. 然而,我们发现,现有的有限责任公司难以有效地协调勘探工作。 他们经常花费大量计算解决自身问题,提出多余的方向,过早地终止勘探,这些病理不会随着我们规模的缩小而减小. 因此,与现有有限责任公司进行多代理协调,仅比简单的公司技术略有改进。 为了解决这个问题,我们引入了LORE(学习管弦乐团探索),这是一个培训管弦乐团LLM以协调多剂探索的两阶段程序. 我们首先在人工合成模型上 进行中测试 旨在灌输有效的管弦乐行为 然后我们通过多回合的RL优化管弦乐器,将下游任务奖励与勘探奖金相结合. 我们的9B和27B管弦乐手通过LORE训练,维持了更广泛的探索,并继续提高作为测试时间计算尺度的性能,超过了计算机科学、数学和自然科学研究一级基准的1M指数。"
+    },
+    {
+      "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
+      "content": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or examine audio-text reliance at an aggregate level, leaving audio-type-specific utilization mechanisms largely unexplored. However, high accuracy on nonspeech tasks may reflect reliance on textual priors rather than audio evidence, potentially overstating audio utilization. In this work, we investigate the speech-nonspeech utilization gap by tracing audio information from encoding to final predictions through representation probing and causal information-flow analysis in LALMs. We find that nonspeech information remains decodable after audio encoding but encounters distinct bottlenecks during language-model processing: insufficient audio-to-text integration for music and ineffective answer readout for sound. Based on these findings, we propose bottleneck-targeted adaptation (BTA), which jointly adapts early and late language-model layers using LoRA and diagnosis-guided training objectives to address the corresponding bottlenecks. Experiments across three LALMs show that BTA improves average in-distribution nonspeech accuracy and audio contribution on MMAU-Pro and MMAR by 7.0 and 3.9 percentage points, while also achieving out-of-distribution accuracy gains on AIR-Bench and largely preserving speech performance with only 43-55% of the trainable parameters required by conventional LoRA. The code is available at: https://github.com/ziqiwang0908/Not-All-Audio-Counts.",
+      "published_at": "2026-12-08T17:20:20+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13543v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13543v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13543v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13543v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "并非所有音频计数:分析并缩小大型音频语言模型中的语音-非语音漏洞",
+      "content_zh": "本文调查了大型音频语言模型(LALMs)中语音和非语音(声音和音乐)音频的利用不均匀. 现有的研究主要通过任务准确性来评价音频理解,或者从整体上审查音频文本的依赖性,使得音频类型的特定利用机制基本上没有得到探讨. 然而,非言论任务的高度准确性可能反映出对文字前科的依赖,而不是对音频证据的依赖,这可能会对音频的利用进行高估。 在这项工作中,我们通过在LALMs中通过表现测试和因果信息流分析追踪从编码到最终预测的音频信息,来调查语音-非语音利用差距. 我们发现非语音信息在音频编码后仍然可以解码,但在语言模式处理过程中遇到了明显的瓶颈:音乐的音频到文本集成不足和声音的解读无效. 基于这些调查结果,我们提议以瓶颈为目标的适应(BTA),即利用LORA和诊断指导的培训目标,共同调整早期和晚期语言模型层,以解决相应的瓶颈。 跨越3个LALM的实验显示,BTA在MMAU-Pro和MMAR上的平均分配非语音精度和音频贡献提高了7.0和3.9个百分点,同时在AIR-Bench上也实现了分配外精度增益,并且基本上保留了语音性能,只有43%-55%的常规LORA所要求的可训练参数. 该代码可在https://github.com/ziqiwang0908/Not-All-Audio-Counts上查阅."
+    },
+    {
+      "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+      "content": "Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back when a fact spans two blocks, which we call the block boundary curse. After fine-tuning three block diffusion models, reverse accuracy on the same facts drops from 68-82% within a block to at most 0.8% across blocks. Under block-causal training, no loss predicts an earlier block from later text. Reordering fixes add this loss, but models complete partly masked targets from visible fragments. By contrast, mask-based fixes let earlier blocks attend forward, but in two-stream training with clean and noisy copies, later clean blocks already read the entity and echo it back. We propose FoldBlock, a fine-tuning method that mixes unchanged documents with single-stream reverse views. Each reverse view has no clean copy and folds a subsampled, shuffled set of later sentences before a heavily masked target block. Inference adds no parameters and keeps the native block-causal mask, decoder, and prefix KV cache. On six benchmarks, FoldBlock raises overall reverse recall from 0.8-5.3% to 55.7-63.1%, beating all native-mask baselines while keeping forward recall.",
+      "published_at": "2026-12-08T17:12:32+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13531v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13531v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13531v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13531v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "区块边界 诅咒:块状扩散语言模型如何带回逆向诅咒",
+      "content_zh": "块扩散语言模型使KV缓冲和可变长生成成为可能,方法是将全序双向关注替换为固定大小的块,这些块内部是双向的,但相互之间是自动递减的. 我们显示,这种交叉区块的自旋带回了逆向诅咒, 当一个事实跨越两个区块时,我们称之为区块边界诅咒。 在细化了三个块扩散模型之后,同一事实的反向精度从一个块内的68%-82%下降到各块间最多0.8%. 在区块-因果训练下,没有损失预言会比后来的文字更早出现区块. 重排修正增加了这一损失,但模型从可见的碎片中完成部分遮掩的目标. 相比之下,基于面具的修补让更早的块前行,但在带有干净和吵闹的拷贝的双流训练中,后期的清洁块已经读取实体并回声. 我们提出FoldBlock,一种微调的方法,将未变的文档与单流反向视图混合. 每个反向视图都没有干净的复制品,在被大量遮盖的目标块前折叠一个被子样,洗涤的后集句子. 推论不增加参数,并保留原生的块-causal面具,解码器,以及前缀KV缓存. 在6个基准上,FoldBlock将整体反向召回率从0.8%-5.3%提高到55.7-63.1%,打破所有本土-面具基线,同时保持召回。"
+    },
+    {
+      "title": "LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution",
+      "content": "Generative writing requires models to infer objectives and constraints that are only partially expressed in a prompt and that vary across contexts while recurring across related tasks. Direct generation leaves these requirements implicit, while existing guidance commonly remains fixed in model parameters or confined to individual prompts. We formulate writing as requirement learning at two coupled levels and introduce LoopWriter, a closed loop framework that represents prompt specific objectives as instance keypoints and recurring requirements as meta keypoints organized in a task ontology. For each prompt, LoopWriter mines and retrieves instance keypoints, reconciles them with prior knowledge, and updates a reusable memory according to verification evidence. Validated regularities are incorporated into the ontology, which in turn supports prompt reinterpretation and missing keypoint construction when current guidance is incomplete. We further train LoopWriter-4B through reinforcement learning with reliability weighted keypoint rewards, enabling the model to reliably realize the selected requirements during generation. Experiments on WritingBench and HelloBench show that LoopWriter-4B achieves the highest overall scores among the evaluated systems. Further analyses show consistent model rankings across evaluators and performance comparable to human curated guidance across responders. These findings support the value of explicit, reusable task representations for generative writing.",
+      "published_at": "2026-12-08T17:09:08+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13521v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13521v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13521v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13521v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "loopWriter:通过关键点采矿和本体学进化法进行基因写作的闭环要求学习",
+      "content_zh": "基因写作需要模型来推断目标和制约因素,这些目标和制约因素只是迅速得到部分表达,而且因背景而异,而因相关任务而反复出现。 直接生成就意味着这些要求,而现有的指导通常仍然固定在模型参数中,或局限于单个提示。 我们将写作作为两个结合层次的要求学习,并引入LoopWriter,这是一个封闭的循环框架,它代表迅速的具体目标,例如关键点和反复出现的要求,作为任务本体学中组织的元关键点。 对于每个提示,LooperWriter地雷和检索实例键点,使其与先前的知识相协调,并根据核查证据更新可重复使用的内存。 经核实的规律性被纳入本体学,这反过来又支持当当前指导不完整时迅速重新解释和缺失关键点构建. 我们通过可靠性加权关键点奖励的强化学习,进一步培训LooperWriter-4B,使模型能够在生成过程中可靠地实现选定的要求。 关于写Bench和Hello Bench的实验显示,LoopWriter-4B在被评价系统中取得了最高的总分. 进一步的分析表明,在评价人员中,模型排名一致,业绩与在答复者中,人类指导相当。 这些结论支持明确、可重复使用的任务说明对于基因书写的价值。"
+    },
+    {
+      "title": "nanoMaternalPFN: A Family of Efficient Lightweight Tabular Foundation Models for Maternal and Perinatal Health Prediction",
+      "content": "Maternal and perinatal prediction in low-resource settings often has few labeled records to learn from and limited compute to deploy on. We present nanoMaternalPFN, a family of lightweight tabular foundation models with three configurations of 357K, 830K and 2.75M parameters, pretrained on synthetic tasks and predicting from labeled context records with frozen weights. We evaluate two Tiny checkpoints, pretrained on a generic prior and on a 70% maternal-informed prior mixture, against single-estimator TabPFN v2 on eight retrospective tasks from seven source cohorts, with 16-64 labeled records per task. Both Tiny checkpoints had AUROC close to TabPFN v2: +0.41 points for Tiny Generic (cohort-level 95% CI -3.42 to +4.23) and -0.05 points for Tiny Mix70 (95% CI -2.54 to +2.43). TabPFN v2 achieved higher observed accuracy and lower Brier score and calibration error. On the same x86-64 CPU under PyTorch, Tiny Generic ran warmed predictions in 6.01 ms versus 66.38 ms, reached a first prediction in 1.20 s versus 3.22 s, and used 283 MiB versus 527 MiB of peak memory. Run with ONNX Runtime, with predictions unchanged, it needed 0.34 s and 121 MiB from a 1.45 MB checkpoint. These results support few-label ranking at low CPU cost, not clinical risk estimation. Code and evaluation evidence: https://github.com/HELPMUMCHATBOT/nanoMaternalPFN",
+      "published_at": "2026-12-08T16:30:08+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13471v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13471v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13471v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13471v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "纳米母体PFN:高效轻量级表型家庭孕产妇和围产期健康预测模型",
+      "content_zh": "低资源环境下的孕产妇和围产期预测往往没有多少标注的记录可以学习,而且计算也很有限。 我们提出纳米MaternalPFN,是一组轻量级表型基础模型,其三个配置为357K,830K和2.75M参数,对合成任务进行预先训练,并从带有冷冻重量的标注上下文记录中预测. 我们评价了两个小检查站,这些检查站在一般的事先和70%的产妇知情的事先混合物上进行预先训练,与单一估计者TabPFN v2对来自7个来源组的8个追溯性任务进行对比,每个任务有16-64个标记记录。 两个小检查站的AUROC接近TabPFN v2: +0.41分的Tiny general(Cohort-level 95% CI -3.42至+4.23)和-0.05分的Tiny Mix70(95% CI -2.54至+2.43). TabPFN v2实现了更高的观测精度,降低了Brier分数和校准误差. 在PyTorch下相同的x86-64CPU上,Tiny Penople运行了6.01 ms对66.38 ms的温暖预测,在1.20 s对3.22 s中达到第一次预测,并使用了283 miB对527 miB的峰值记忆. 运行与ONNX Truntime,预测不变,它需要0.34 s和121 MiB从一个1.45 MB检查点. 这些结果支持以低CPU成本进行很少标签排名,而不是临床风险估计. 代码和评价证据:https://github.com/HELPMUMCHATBOT/nanoMaternalPFN"
+    },
+    {
+      "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+      "content": "Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused largely on application-specific tasks such as generating slides and performing spreadsheet calculations. How to systematically train agents through reinforcement learning (RL) to make precise, user-specified edit actions across applications remains underexplored. A central challenge is to translate the intended effects of diverse Office operations into conditions that can be verified reliably in the saved file. We present OfficeRL, to our knowledge the first open RL environment for training Office-editing agents with verifiable rewards across Word, Excel, and PowerPoint. We unify editing tasks across the three applications by encoding the expected effects of Office operations as 675 executable rules over Office Open XML (OOXML) files. Then we use a synthesis pipeline that combines rules to create multi-goal editing tasks for documents retrieved from Common Crawl or generated by LLMs. A deterministic scorer applies the relevant rules and whole-file integrity checks to each submitted document. We train Qwen3.5-9B on these tasks in OfficeRL using group-relative RL (DPPO-TV). The resulting model, OfficeRL-9B, outperforms its base model on four external professional benchmarks (SpreadsheetBench Verified, PPT-Eval, WordEval, and OmegaUse-OfficeVal) and surpasses the larger Qwen3.5-35B-A3B on each benchmark's primary metric. Relative to Qwen3.5-9B, it improves the success rate on PPT-Eval by 20.0 percentage points and the pass rate on SpreadsheetBench Verified by 18.8 points. We openly release all assets at https://github.com/baidu-frontier-research/OfficeRL.",
+      "published_at": "2026-12-08T16:15:42+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13448v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13448v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13448v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13448v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "OfficeRL:通过核实的任务综合培训办公室-编辑人员",
+      "content_zh": "大型语言模型(LLM)代理商显示出提高知识工作生产率的希望,其中编辑文件、电子表格和演示是日常活动。 先前的工作主要侧重于应用程序特定的任务,如制作幻灯片和进行电子表格计算。 如何通过强化学习(RL)系统培训代理商,在各种应用程序中采取精确的、用户指定的编辑行动,仍然没有得到充分利用。 一项核心挑战是将办事处各种业务的预期效果转化为可在所保存的文件中可靠核实的条件。 据我们所知,我们介绍的是培训Office编辑人员的第一个开放的RL环境,在整个Word、Excel和PowerPoint中都有可核查的奖励。 我们统一三个应用程序的编辑任务,将Office操作的预期效果编码为675条可执行规则,适用于Office Open XML(OOXML)文件。 然后我们使用一个综合管道,将规则结合起来,为从Common Crawl检索或由LLMs生成的文件创建多目标编辑任务. 确定计分员对提交的每份文件适用相关规则和完整文件的完整性检查。 我们在OfficeRL使用组合相对RL(DPPO-TV)对这些任务进行Quen3.5-9B训练. 由此产生的模型OfficeRL-9B在四个外部专业基准(Spreadsheet Bench Verifed,PPT-Eval,WordEval,和OmegaUse-OfficeVal)上超越了它的基础模型,并超越了每个基准的主要度量标准上更大的Quen3.5-35B-A3B. 相对于Quen3.5-9B,它提高了PPT-Eval上的成功率20.0个百分点,以及电子表格Bench上的通过率18.8个百分点。 我们公开在https://github.com/baidu-frontier-research/OfficeRL发布所有资产."
+    },
+    {
+      "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+      "content": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views: a mean-pooled single vector for classification, clustering and similarity, and 128-dimensional per-token vectors scored with MaxSim (late interaction) for search. Training has two stages. The first distills Qwen3-Embedding-8B into the single vector on 800k decontaminated Portuguese texts. The second trains both views jointly on up to 690k synthetic query-passage pairs written by an LLM and filtered by a teacher round trip, with mined hard negatives and knowledge distillation from a ColBERT teacher. On MTEB-BR, a benchmark of native Brazilian-Portuguese tasks, the 1.5M and 7.5M models reach 48.6 and 50.0 macro when the eight search tasks are routed to the MaxSim view (46.0 and 48.7 with the single vector alone). No model below 97M parameters on the MTEB-BR leaderboard scores higher. On four CPU cores the two models encode 390 and 80 passages per second, 18 and 3.7 times as many as multilingual-e5-small. In our ablations, a pretrained initialization brought no gain for the single vector, more synthetic data mattered more than the choice among ColBERT teachers, and a much larger teacher hurt a very small student. Scaling the student to 37.5M parameters adds only +1.1 macro. A comparison with the teachers suggests why: in search the students reach 91-97% of their ColBERT teachers, but they recover only 67-78% of the large teacher's pair-classification and STS quality, which points to the supervision signal rather than model capacity as the limiting factor. Models, code, training data and teacher vectors are released under permissive licenses.",
+      "published_at": "2026-12-08T16:11:16+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13444v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13444v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13444v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13444v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "DoZero:从Scratch训练出来的小型葡萄牙嵌入模型",
+      "content_zh": "我们介绍一个由巴西-葡萄牙文本混合模型组成的家庭DoZero,其参数为1.5M、7.5M和37.5M,由随机初始化培训。 每个模型都是一个单一的混合专家编码器,具有两种输出视图:一个平均集合的单向量用于分类,集群和相似性,另一个是128维的每托肯矢量与MaxSim(晚期交互)得分用于搜索. 培训分为两个阶段。 第一批蒸馏出Qune3-Embedding-8B在800k解毒葡萄牙文本上进入单向量. 第二列列车对最多690k的合成查询-通道对进行联合查看,这些对对由LLM编写,经教师往返过滤,由ColBERT一名教师进行挖掘硬底片和知识蒸馏。 在MTEB-BR上,巴西-葡萄牙本土任务的基准,1.5M和7.5M模型在将8个搜索任务路由到MaxSim视图时达到48.6和50.0宏(单向量为46.0和48.7). MTEB-BR领导板上没有低于97M参数的模型得分较高. 在四个CPU核心上,两个模型编码为每秒390和80段,18和3.7倍于多语言-e5-小. 在我们的战役中,经过预先训练的初始化并没有给单一矢量带来任何好处,比ColBERT教师的选择更重要的合成数据,一个大得多的教师伤害了一个很小的学生. 将学生放大到37.5M参数只增加+1.1宏. 与教师的对比表明原因:在搜索中,学生达到其ColBERT教师的91-97%,但他们只恢复了大教师的对等分类和STS质量的67-78%,这说明监督信号而不是模型容量是限制因素. 模型、代码、培训数据和教师载体均根据许可发放。"
+    },
+    {
+      "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+      "content": "Language agents often fail when intermediate errors derail execution. We introduce AgentBlackBox, which converts failed executions into replay-verified counterfactual supervision. It diagnoses failures, proposes executable repairs, and evaluates them through verified replay from appropriate restart conditions. These branches train a Counterfactual Agent World Model (CAWM) to predict outcomes and post-repair trajectories. Its primary ranking score is read before trajectory decoding. On 2WikiMultiHopQA, DBBench, and OSBench, CAWM achieves threshold-grouped average precision of .73298/.57350/.55484 and mixed-group Top-1 accuracies of .923/.796/.873. With one repair trial, CAWM recovers 84.3-92.4% of failures with a successful candidate. Across all retained failures, the corresponding rates are 15.49%, 12.16%, and 12.92%. At the same budget on 2WikiMultiHopQA, CAWM recovers 32 more failures than always applying the final-answer check.",
+      "published_at": "2026-12-08T16:09:03+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13437v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13437v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13437v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13437v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "Agent BlackBox: 学习调试和修复语言代理的反事实世界模型",
+      "content_zh": "当中间错误使执行脱轨时,语言代理经常失败. 我们介绍BlackBox探员 将失败的处决 转换成重播验证的反事实监督 它诊断故障,提出可执行修复,并通过在适当的重启条件下经过核实的重播来评估故障. 这些分支培训一个反事实代理世界模型(CAWM),以预测结果和修复后的轨迹. 其主排名分数在轨迹解码前读取. 在2Wiki MultiHopQA,DBBench,以及OS Bench上,CAWM实现阈值组平均精度为73298/57350/55484,混合组Top-1的精度为0.923/796/873. 通过一次修理试验,消除妇幼疾病委员会发现84.3%-92.4%。 在所有保留的失败中,相应的失败率为15.49%、12.16%和12.92%。 在2Wiki MultiHopQA的同一份预算中,CAWM恢复了32个失败,比总是应用最后的回答检查还要多."
+    },
+    {
+      "title": "Synthetic Identities as Demographic Priors: Anchoring Digital Twins to Estimate Subgroup Opinion",
+      "content": "Surveys serve a democratic purpose, letting the citizens express their opinion on a variety of topics, and giving a voice to minority groups that seldom have the opportunity to express themselves. However, small surveys often reach too few members of a demographic subgroup to estimate how that group would answer. In this paper, we give a language model one real result per question, the average distribution of answers in the sample, and ask it to estimate the distribution for a subgroup such as Republicans aged 65 and older. We evaluate these estimates against held-out respondents from two U.S. surveys fielded after the models stated training cutoffs. With 100 respondents per question and a median of five per subgroup, an estimator that combined LLMs with demographic regression reduced squared error by 25--31\\% compared with regression fitted to the same 100 respondents. The combined estimator also outperformed regression in each of 20 separately drawn 100-person samples per survey.",
+      "published_at": "2026-12-08T16:03:12+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13424v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13424v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13424v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13424v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "合成特征作为人口学前身:将数字双胞胎引向估计分组意见",
+      "content_zh": "调查符合民主目的,让公民就各种专题发表意见,并让很少有机会表达意见的少数群体发表意见。 然而,小型调查往往只涉及人口分组的成员太少,无法估计该分组将如何回答。 在本文中,我们给出了一个语言模型,每个问题一个真正的结果,样本中答案的平均分布,并要求它估计像65岁及以上的共和党人这样的分组的分布. 我们对照两个美国调查的被搁置答复者来评估这些估计数。 每个问题有100个答卷人,每个分组有5个中位数,一个将有限责任数据与人口回归相结合的估算器将平方误差减少25-31++x,而同100个答卷人对应的回归则减少25-31+x。 综合估计器在每次调查中分别抽取的20个样本中,每个样本的成绩都超过100人。"
+    },
+    {
+      "title": "Sample Frequencies Are Not Probabilities: Label-Free Thresholds for Set-Valued Self-Consistency",
+      "content": "Drawing several samples and combining them is standard test-time practice. When outputs are sets (entity mentions, relation triples, labels, keyphrases), combining means keeping the candidates that appear in more than a fraction $θ$ of samples, and practice defaults to $θ= 1/2$. Across 246 model-dataset cells from 29 checkpoints of the main grid and five kinds of set-valued output, the F1-optimal threshold lies below one half in 192. The reason is that a sample frequency is not a probability of correctness: every task family we measure is overconfident. Sampling sharpness accounts for the extra miscalibration of instruction-tuned models wherever tuned and base samplers can be matched: temperature and instruction tuning are two routes to sharpness, and matching tuned and base checkpoints on sharpness removes the apparent tuning gap (on the same points, from +0.099 to +0.001 across 17 base/instruct pairs). We show that if precision is proportional to frequency, the unknown scale of the overconfidence cancels from the optimal threshold, which becomes a fixed point that needs only the number of gold items. Estimating that number from the samples gives $θ_{\\mathrm{self}}$, a rule with zero labels and zero parameters; on our grid it beats a grid search on ten labeled examples (+0.013 F1, interval above zero). It falls short when models over-produce, as on several real-world tasks; correcting the gold count from ten inputs removes most of that loss: the resulting $θ_ρ$ beats grid search on our grid (+0.017) and on six real-world tasks in biomedical, e-commerce, legal, privacy, job-posting and content-moderation text (+0.009; intervals above zero), with no item-level labels. On these tasks, what aggregation buys over a greedy decode is precision: it rises in all 89 cells.",
+      "published_at": "2026-12-08T16:02:26+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.13423v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.13423v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.13423v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.13423v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "样本花纹不是概率:设定的自定义无标签阈值",
+      "content_zh": "绘制几个样本并将其合并是标准测试时间做法。 当产出被设定(实体提及、关系三重、标签、键词)时,结合意味着将样本中所含的候选者保留在一小部分(美元)以上,而且做法默认为1/2美元。 在主网格29个检查站的246个模型数据集和5种设定值产出中,F1-最佳阈值低于192的一半。 原因是样本频率不是正确概率:我们衡量的每个任务家族都过于自信. 采样锐度是校准调制的模型在调制器和基准采样器可以匹配的地方出现额外校准错误的原因:温度和指令调制是调制锐度的两个途径,而调制和基准检查站在调制锐度上的匹配可以消除明显的调制差距(在同一点上,从+0.099到+0.001跨17个基/指令对). 我们显示,如果精度与频率成正比,未知的过度自信尺度就取消了最佳阈值,这变成了一个仅需要金品数量的固定点. 从样本中估计该数字给出了$θ_{\\mathrm{self}}$,这个规则带有零标签和零参数;在我们网格上,它比10个标注的例子(+0.013 F1,间隔高于零)的网格搜索要好. 当模型超量生产时,如在几个现实世界的任务上;从10个投入中修正金数,消除了大部分损失:由此产生的美元在我们的网格上(+0.017)和在生物医学、电子商务、法律、隐私、职位张贴和内容修改文本(+0.009;间隔高于零)的六个现实世界任务上都比起网格搜索。 在这些任务上,集合比一个贪婪的解码要精确:它在所有89个细胞中上升."
+    }
+  ]
+}
