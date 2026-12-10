@@ -1,0 +1,443 @@
+{
+  "generated_at": "2026-12-10T20:18:09.472511+00:00",
+  "count": 14,
+  "subjects": [
+    "paper"
+  ],
+  "articles": [
+    {
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "content": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decouples answer preparation from notification delivery to enable low-latency responses and accurate proactive notifications. Its duplex architecture advances perception and candidate answer generation in parallel on shared visual features, moving part of answer computation before triggering while maintaining continuous observation. A temporal notification module learns when to deliver these candidates through request-level sequence supervision, treating valid notification times for each event as alternatives while jointly constraining event coverage, response timing, and notification counts. We further introduce JIT-Respond and request fulfillment rate (RFR) to evaluate complete request fulfillment across single-occurrence, recurring-event, and no-event monitoring scenarios. On JIT-Respond, StreamJIT achieves an RFR of 38.96%, compared with 15.58% for its Qwen3-VL-4B-Instruct backbone baseline. This work highlights the effectiveness of duplex architecture for streaming video models, paving the way for future bounded-memory streaming systems.",
+      "published_at": "2026-12-09T18:59:31+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15490v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15490v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15490v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15490v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "StreamJIT:及时主动视频互动的双推论",
+      "content_zh": "主动流传的视频交互需要系统持续执行监测请求,并在发生目标事件时迅速作出反应. 现有方法将生成答案留在触发后的关键路径上,而仅事件覆盖并不能确定通知的时间和频率是否满足监测请求. 为了克服这些局限性,我们提议采用 \" 即时 \" (Stream-in-Time)办法,使 \" 即时 \" (Just-in-Time)与 \" 通知交付 \" 分开,从而能够作出低度反应和准确的主动通知。 其双层架构在共享的视觉特征上平行推进感知和候选答案生成,在启动前移动部分答案计算,同时保持连续观测. 一个时间通知模块通过请求级别的序列监督来学习何时交付这些候选人,将每个事件的有效通知时间作为替代办法处理,同时共同限制事件覆盖面、反应时间和通知计数。 我们进一步采用联合信息技术响应和要求实现率(RFR),以评价在单一事件、经常性事件和无事件监测情景中实现全部要求的情况。 在JIT-Respond上,StreamJIT实现了38.96%的RFR,与之相比,Qun3-VL-4B-指令骨干基线为15.58%. 这部作品凸显了双层建筑对流视频模型的功效,为未来的有界流线系统铺平了道路."
+    },
+    {
+      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+      "content": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access to downstream questions. Experiments demonstrate a 12.3% improvement in downstream question-answering scores while reducing task-agent token usage. Our results highlight the importance of learning not just what to see, but what to remember for personal AI agents.",
+      "published_at": "2026-12-09T18:59:28+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15489v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15489v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15489v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15489v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "学习为个人AI代理撰写背景化视觉记忆",
+      "content_zh": "标准图像标题描述的图像是孤立的,俯瞰个人背景和图像之间的连接,使其有意义. 我们引入了pix2mem-agent,一个记忆写作代理,学习将孤立的图像字幕转换成背景化的视觉记忆. 我们的代理人自主探索用户的长期照片历史,将图像和时间的相关观测联系起来,并以个性化信息丰富字幕. 我们利用强化学习来训练特工,同时给予双重奖励,既要兼顾背景信息,又要注重视觉的忠诚,不能接触下游的问题。 实验显示下游问答分数提高12.3%,同时降低任务代理符号使用率. 我们的成果凸显了不仅要学习看什么,还要学习个人AI代理的记忆."
+    },
+    {
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "content": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspect, and can overlook small misalignments. In refinement, it predicts numerical values, such as object poses and light powers, by trial and error, which is slow and imprecise. Both, however, are well-studied problems in 3D vision. We present AHa-3D, a harness that brings 3D vision into the agentic loop as tools and leaves the judgments to the agent. For feedback, we leverage 3D-based priority queues and frame proposals to tell the agent what to inspect and from which frames, and X-Ray overlays the depth difference and the object's edges on the input, so that even a few-pixel offset becomes visible. For refinement, numerical solvers fit object poses and light powers, and the agent accepts or rejects each fit. AHa-3D lowers the Chamfer Distance of the best prior method on HARMONY300 by 20% and its photometric loss by half, outperforms all the baselines on two video benchmarks, and builds complete rooms from in-the-wild RGB videos. The project page is at https://kevinxu02.github.io/real2sim-indoor-site/aha3d/.",
+      "published_at": "2026-12-09T18:58:34+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15487v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15487v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15487v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15487v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "AHa-3D:基于3D的反馈和精细循环,用于代理 Real2Sim",
+      "content_zh": "GPT-6 Astra等边疆编码代理现在可以将整个房间写成Blender程序,这使得它们成为从照片或视频中实现Real2Sim(Real2Sim)重建的有希望的路线. 这些代理在反馈-精炼循环中工作:它们使场景,与输入进行对比,编辑场景程序. 我们系统地研究这一循环,发现其中每一部分都有问题。 在反馈中,代理者会挣扎寻找错误:它不知道检查对象和框架是哪个,并且可以忽略小的错配. 在完善中,它通过试验和误差来预测数值,如物体的摆设和轻功率,这些数值是缓慢和不准确的. 然而,两者在3D愿景中都是经过充分研究的问题. 我们呈现的是AHA-3D,一种将3D视觉带入代理循环作为工具,并将判断权留给代理. 对于反馈,我们利用基于3D的优先排队和帧建议,告诉代理检查什么以及从哪一个帧,X-Ray在输入上覆盖深度差和对象的边缘,这样即使几个像素的偏移也变得明显. 为了完善,数字解析器适合对象姿势和轻功率,代理人接受或拒绝每个适合. AHA-3D将HARMONY300上最佳前置方法的Chamfer距离降低20%,其光度损失降低一半,在两个视频基准上超过了所有基线,并且从闪烁的RGB视频中建造完整的房间. 项目网页见https://kevinxu02.github.io/real2sim-indoor-site/aha3d/。"
+    },
+    {
+      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "content": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines the representation of a frozen, pretrained reconstruction model and thereby enabling fine-grained high-resolution reconstruction. Our core innovation is to decouple high-resolution spatial detail from multi-frame reasoning, by injecting features from a frozen 2D foundation model into intermediate encoder blocks. This enables the frozen decoder to read out sharp, high-resolution geometry without costly retraining and bypassing the need for scarce and expensive high-resolution 3D and 4D data. Applied to D4RT and without additional high-resolution supervision, CROSSBOW improves video depth and point map accuracy, yielding remarkably sharp geometry that recovers thin structures, separates visually similar surfaces, and delineates clean object boundaries against the sky.",
+      "published_at": "2026-12-09T18:58:32+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15486v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15486v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15486v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15486v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "COSSBOW: 高效的交叉配制 4D 代表",
+      "content_zh": "从视频中回收细微的几何细节,如薄的结构以及尖锐的物体边界,仍然是向导3D和4D重建模型的关键挑战. 重建的质量最终取决于代表的质量: 任何解码器都无法回收编码器从未捕捉到的精细细节,无论查询密度如何. 我们引进了CROSBOW,这是一种高效的轻量级适配器,它改进了一种冷冻、预先训练的重建模型的表述,从而能够进行精细的高分辨率重建。 我们的核心创新是将高分辨率的空间细节与多帧推理脱钩,从冷冻的2D基模型中将特征注入中间编码器块. 这使得被冻结的解码器能够读出尖锐的高分辨率几何,而无需昂贵的再培训,并绕过对稀缺和昂贵的高分辨率3D和4D数据的需求. COSSBOW应用于D4RT,没有额外的高分辨率监督,改进了视频深度和点地图的精确度,产生了非常尖锐的几何学,可以恢复薄薄的结构,分离视觉相似的表面,并划定了与天空相对的干净物体界限。"
+    },
+    {
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "content": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, performed directly in the representation space of a 3D foundation model. Our key insight is that this space inherently supports both identifying the distractor-corrupted tokens and retrieving the occluded content from other views. DiFF3R learns a flow-matching model that transports the features of each view toward their distractor-free counterparts, requiring no distractor masks at inference. A novel-view synthesis branch and distractor-aware supervised contrastive loss aid cross-view completion, while token-wise adaptive inference enables efficient sampling. We also construct Distract3D, a paired clean-distractor dataset where inserted objects act as transient distractors or as static objects, forcing the model to distinguish them by cross-view consistency. Experiments on real-world distractor benchmarks demonstrate the effectiveness of DiFF3R.",
+      "published_at": "2026-12-09T18:58:13+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15485v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15485v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15485v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15485v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "DiFF3R: 通过跨视频特性重建",
+      "content_zh": "无灾难的3D重建旨在从偶然捕获的图像中恢复静态场景,其中瞬态物体,或分心器引起隔离. 现有方法过滤出分散分流器,或者作为每场优化期间的外围,这需要密集捕捉,或者作为向导3D基础模型的低信心区域. 然而,这种过滤只会去除分散注意力者,而不恢复他们占据的静态内容,在重建中留下漏洞. 我们提出DiFF3R,这是一个向前进的框架,它把无分散注意力的重建作为完成的任务,直接在三维基础模型的代表空间中进行。 我们的关键见解是,这个空间内在地支持识别分心器-腐蚀的符号和从其他观点中检索被占用的内容。 DiFF3R学习了一种流配模型,将每个视图的特征传送到其无干扰器的对应物上,在推论时不需要有分散器面具. 一个新颖-视觉合成分支和分辨器-意识监督的对比性损失援助交叉视图的完成,而象征性的适应性推论则能够有效取样。 我们还构建了Distract3D,一个对齐的清洁散射器数据集,其中插入的物体起到瞬态分散器或静态物体的作用,迫使模型通过交叉视图一致性来区分它们. 关于现实世界分心器基准的实验证明了DiFF3R的有效性."
+    },
+    {
+      "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+      "content": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040 independently validated question--answer pairs guided by user-elicited needs. This benchmark reveals that long-horizon visual understanding is costly, and that the key to an effective personal AI agent is knowing how to find relevant evidence and decide when to escalate from textual memory to visual inspection. Motivated by these insights, we present camroll-agent, a trainable agent for question answering over personal photo histories. Our camroll-agent searches a hierarchy of summaries, image captions, and source images. To learn this evidence-acquisition policy, we introduce a modality-aware GRPO objective that relates textual and visual evidence use to answer quality while reweighting question groups. Our trained agent, using Qwen3.8-27B, performs on par with proprietary models, including Gemini 3.7 Flash, Claude Opus 5, and GPT 5.6 Sol.",
+      "published_at": "2026-12-09T18:57:02+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15482v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15482v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15482v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15482v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "学习长视距个人视觉数据的合理性",
+      "content_zh": "个人AI代理商越来越受欢迎,目的是了解用户的背景,然后代表用户采取行动,主要是通过与用户的文本互动. 然而,许多用户的数据和见解是多模式的,经过多年的智能设备积累(例如照片、截图、录像和幻灯片)。 因此,许多用户请求可能涉及对长视多式个人数据的推理。 在本文中,我们研究了特工们需要回答基于长期个人照片历史的问题的背景。 我们首先建立了一个基准,由213人的167 286幅图像和17 040幅独立验证的以用户需求为指南的问答对图。 这个基准揭示了长视距视觉理解的成本很高,有效的个人AI代理的关键在于知道如何找到相关证据,并决定何时从文字记忆升级到视觉检查. 受这些见解的驱使,我们呈现出一位可训练的代理商,在个人照片历史中回答问题。 我们的摄像头代理搜索了一组摘要、图像标题和源图像。 为了了解这一证据获取政策,我们引入了一种模式认识的GPRO目标,该目标涉及文字和视觉证据用于回答质量问题,同时对问题组重新加权。 我们训练有素的特工使用Quen3.8-27B,与专有型号相同,包括双子座3.7 Flash,Claude Opus 5和GPT 5.6 Sol."
+    },
+    {
+      "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+      "content": "Deep learning has enabled large-scale cell segmentation and classification in hematoxylin and eosin (H&E) images. However, these models, particularly their cell classification performance, often degrade under domain shift. While supervised fine-tuning can mitigate this issue, it requires costly pathologist annotations. To address this limitation, we propose a lightweight unsupervised domain adaptation (UDA) framework, CellUDA, to improve cross-dataset cell classification. Built upon the mean-teacher paradigm, our method operates directly on cell-instance embeddings, introducing embedding space augmentations and a pseudo-label filtering strategy for selective consistency-weighted learning. These ideas enable more robust domain adaptation with minimal computational overhead and no additional annotations in the new domain. We evaluate our approach on multiple public benchmarks, including CoNSeP, BRCA-M2C, and PanopTILs. Across diverse transfer settings, CellUDA improves macro-F1 score by up to 5.6% over the best baseline, while at the same time speeding up training by at least 5x and reducing peak GPU memory usage by 10-40 GB compared with other UDA baselines. Our code is available at https://github.com/hp10086/CellUDA.",
+      "published_at": "2026-12-09T18:49:29+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15465v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15465v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15465v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15465v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "细胞UDA:在组织病理学中对细胞分类的无监督域适应",
+      "content_zh": "深入的学习使得在异马托基林和eosin(H&E)图像中能够进行大规模细胞分化和分类. 然而,这些模型,特别是它们的细胞分类性能,往往在域位移下降解. 虽然有监督的微调可以缓解这一问题,但需要有昂贵的病理学家说明。 为解决这一局限,我们提出一个轻量级的无监督域适应(UDA)框架CellUDA,以改进跨数据集细胞分类. 我们的方法基于中度教师模式,直接在细胞内嵌入上运作,引入嵌入空间增强和选择性一致性加权学习的假标签过滤策略。 这些想法可以使域内适应更加有力,计算间接费用最低,新域中没有附加说明。 我们评价我们在多种公共基准方面的做法,包括CoNSeP、BRCA-M2C和PanopTILs。 在整个不同的传输设置中,CellUDA比最佳基线提高宏-F1分数最高5.6%,同时加快培训至少5x,比其他UDA基线降低顶峰GPU内存使用. 我们的代码可查阅https://github.com/hp10086/CellUDA。"
+    },
+    {
+      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+      "content": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. We find that naively fine-tuning video generative models on pairs of videos with and without the requested edits leads to a failure we call the reference shortcut: the model tends to copy the reference motion and ignore the instruction. It occurs because the image and the reference video determine most of the target video, allowing the model to achieve a low training loss without following the instruction. To address this problem, we propose the instruction contrast, an additional term in the flow-matching objective that encourages the model to focus on fine-grained motion differences induced by the text instruction. Although fine-tuned only on rendered videos, EditAnimate generalizes to real people and filmed motions, as well as to cartoon and animal characters. On in-the-wild videos, it makes the requested edits while preserving the remaining reference motion better than all compared methods, including commercial systems.",
+      "published_at": "2026-12-09T18:49:01+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15464v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15464v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15464v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15464v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "Beyond Motion Copying: 指令引导字符动画通过指令对比",
+      "content_zh": "字符图像动画旨在利用参考视频的动作在静态图像中激活一个角色,而现有的方法是忠实地复制这个动作. 然而,创作者往往需要修改现实世界视频中的特定运动属性,如运动方向或肢体姿势,同时保留运动的其余部分. 我们介绍EditAnimate,一种在进行文本指令指定的编辑时遵循参考视频的方法. 我们发现,在对等视频上天真地微调视频基因模型,无论有无要求的编辑,都会导致一个失败,我们称之为参考快捷方式:模型倾向于复制参考运动而忽略指示. 它之所以发生,是因为图像和参考视频决定了大多数的目标视频,使得模型在不遵循指令的情况下实现了低度的训练损失. 为了解决这个问题,我们提议了指令对比法,在流量匹配目标中增加一个术语,鼓励该模型侧重于文本指令引起的精细运动差异。 EditAnimate对真人和拍摄动作以及漫画和动物人物的概括。 在闪闪发光的视频上,它使请求的编辑同时保留剩余的参考运动比包括商业系统在内的所有比较方法更好."
+    },
+    {
+      "title": "Performance Analysis of Deep Transfer Learning Model in Brain Tumor Classifications",
+      "content": "Brain tumors cause many serious diseases nowadays. While implementation with convolutional neural networks and deep learning frameworks is a feasible approach for accurately managing the classification of brain tumors from magnetic resonance imaging, it requires careful preprocessing steps and specialized architectural designs. The proposed work is based on tumor classification using deep learning algorithms. For deep learning, CNN and transfer learning approaches use most of the algorithms to achieve good classification performance from MRI images. So, we focused on a deep learning approach to create an efficient and effective transfer learning model using GoogLeNet, ResNet50, and EfficientNetB0. The objectives of the research are divided into several parts. We started with data preparation and then used the transfer learning approach model to show good accuracy in prediction. Since Transfer Learning approaches to image classification are commonly utilized, we aim to run experiments on our dataset using three pre-trained models to discover the best-performing model that fits our dataset. We will propose our best-performing model after assessing the experimental results of the Transfer Learning method.",
+      "published_at": "2026-12-09T18:48:02+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15460v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15460v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15460v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15460v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "脑肿瘤分类中的深转移学习模型的性能分析",
+      "content_zh": "脑瘤造成许多严重的疾病。 虽然用进化神经网络和深层学习框架进行实施是准确管理磁共振成像中脑瘤分类的可行方法,但需要谨慎的预处理步骤和专门的建筑设计. 拟议的工作以肿瘤分类为基础,使用深层学习算法. 对于深层学习,CNN和转移学习方法使用大多数算法从核磁共振图像中实现良好的分类性能. 因此,我们专注于一种深入的学习方法,利用GoogleNet、ResNet50和高效的NetB0创建高效有效的转移学习模式。 研究的目标分为几个部分. 我们从数据准备开始,然后使用转移学习方法模型来显示良好的预测准确性. 自转让以来 通常采用学习方法进行图像分类,我们的目标是利用三个经过预先培训的模型在我们数据集上进行实验,以发现符合我们数据集的最佳运作模式。 在评估转移学习方法的实验结果之后,我们将提出最佳的绩效模式。"
+    },
+    {
+      "title": "Sketch First, Details Later: Reliability-Guided Self-Supervised Cross-View Geo-Localization",
+      "content": "Self-supervised cross-view geo-localization aims to learn cross-view representations without using paired training data. Existing synthesis-assisted methods leverage a synthetic view to initialize cross-view correspondence and further train on real images with self-supervised or semi-supervised approaches. However, the inconsistent reliability within synthetic views is overlooked. While the spatial layout of roads and buildings is relatively stable, local appearance is often distorted by synthesizer-induced artifacts. The direct use of synthetic views introduces noisy supervision, which biases the initial representation and reduces the quality of subsequent pair mining. To address this, we propose RSGeo, a reliability-guided self-supervised framework with two training stages. Firstly, Structure-Centric Training captures reliable coarse spatial structures in synthetic views, and discriminative and view-consistent regions in panoramas, providing structure-centric cross-view representations. Furthermore, Progressive Discriminant Learning gradually expands the panorama-satellite pair training set while alleviating noisy supervision from incorrect pairs, allowing the model to learn fine-grained discriminative features from real satellite images. Experiments on CVUSA and CVACT show that RSGeo outperforms existing self-supervised methods and demonstrates stronger generalization ability.",
+      "published_at": "2026-12-09T18:34:28+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15437v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15437v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15437v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15437v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "Sketch First, Details later: Relicity-Guided 自导自演的跨View地理本地化",
+      "content_zh": "自我监督的交叉视图地理定位旨在学习交叉视图表现,而不用对称的训练数据. 现有的合成辅助方法利用合成视角来初始化交叉视图通信,并用自我监督或半监督的方法进一步对真实图像进行培训. 然而,人们忽略了合成观点中不一致的可靠性。 虽然道路和建筑物的空间布局相对稳定,但当地外观往往被合成器引起的文物扭曲. 直接使用合成观点引入了吵闹的监管,这偏向了最初的表示,并降低了后续对偶开采的质量. 为了解决这一问题,我们提议建立RSGeo,这是一个可靠指导的自我监督框架,分两个培训阶段。 首先,结构-子化培训在合成观点中捕捉到可靠的粗糙空间结构,在全景区捕捉到有区别和相容的空间结构,提供以结构为中心的交叉视图表述。 此外,进步歧视者 学习逐步扩展全景-卫星对子训练集,同时减轻不正确对子的噪音监督,使模型能够从真实的卫星图像中学习精细的差别特征. 对CVUSA和CVACT的实验显示,RSGeo的性能超过了现有的自我监督方法,并显示出更强的通缩能力."
+    },
+    {
+      "title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
+      "content": "Few-step distillation of diffusion models is widely performed with distribution matching distillation (DMD), which achieves high visual quality at the cost of sample diversity. Recently, $π$-Flow has emerged as a promising alternative that preserves diversity by training a velocity policy to imitate the teacher along student-generated trajectories, yet it still lags behind DMD in visual quality, especially at 2 NFE. In this work, we show that this gap stems from state-dependent teacher reliability: while $π$-Flow queries the teacher at student-generated states, a diffusion teacher is reliable only near its own trajectories, and errors accumulated over a long jump carry queries into regions where teacher supervision breaks down. Building on this analysis, we introduce $π^2$-Flow, a progressive $π$-Flow distillation framework that keeps supervision within reliable regions. To learn a strong 4-NFE model, $π^2$-Flow trains the student with on-policy $π$-Flow under a jump-length curriculum that gradually expands queries from short to long jumps. To avoid querying the teacher after long jumps at fewer steps, we further distill this 4-NFE model into a 1-2 NFE student by imitating the frozen 4-NFE policy along a small, fixed set of its trajectories. Across Qwen-Image and Wan2.1 (1.3B and 14B), $π^2$-Flow outperforms prior $π$-Flow-based methods and closes the quality gap with DMD at 4 and 2 NFE (1 NFE on Qwen-Image), while preserving higher overall sample diversity.",
+      "published_at": "2026-12-09T18:29:36+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15428v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15428v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15428v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15428v1"
+        }
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "2美元- 美元:分析和改进",
+      "content_zh": "扩散模型的几步蒸馏被广泛采用分布匹配蒸馏(DMD),以样品多样性为代价实现高视觉质量. 最近,$-Flow作为一种有希望的替代方案出现,它通过培训速度政策来保持多样性,沿学生创造的轨迹模仿教师,然而在视觉质量方面仍然落后于DMD,特别是在2 NFE. 在这项工作中,我们显示,这一差距来自国家依赖的教师的可靠性:虽然$ $ – Flow在学生产生的州询问教师,但传播教师只有在接近其自身的轨迹时才可靠,在长时间跳跃中积累的错误会把询问带入教师监管崩溃的地区. 基于这一分析,我们引入了“2美元-Flow”这一渐进式的“1美元-Flow”蒸馏框架,在可靠的区域内进行监督。 为了学习强力的4-NFE模式,$π^2$-Flow在跳跃长度课程下用$π1$-Flow训练学生,将询问从短跳逐渐扩展至长跳. 为了避免在短步跳跃后询问老师,我们进一步将这款4-NFE模型分解成1-2NFE学生,方法是按照一套小的,固定的轨道来模仿冻结的4-NFE政策. 纵观Wen-Image和Wan2.1(1.3B和14B),在使用基于$-Flow的方法之前,$-2$-Flow的成绩优于$-Flow,并在4和2NFE(Quen-Image上的NFE)上与DMD缩小质量差距,同时保持较高的整体样本多样性."
+    },
+    {
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "content": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-language description encouraging undesirable behaviors. This removes the need for task-specific RL training while providing a simple and interpretable way to control contrastive rewards. On mathematical reasoning tasks, we show that steering the negative teacher toward incorrect or non-rigorous reasoning substantially improves the reward's training effectiveness, whereas positive steering using privileged information or behavioral descriptions yields only marginal gains. We analyze this asymmetry through the Steering-Success Rate, defined as the probability that a completion from the steered policy is preferred over (for positive steering) or dispreferred to (for negative steering) one from the base policy. We theoretically show that this quantity is related to the converged student's win rate over its KL-regularized reference policy under certain conditions. Through ablations, we show that training performance follows the trend of the Steering-Success Rate of its corresponding contrastive reward. In particular, negative steering consistently achieves higher success rates than positive steering, and improving its reliability further enhances the reward's training effectiveness. Together, our results establish natural-language steering as a simple and intuitive approach to contrastive distillation, while highlighting Steering-Success Rate as a useful criterion for designing effective contrastive rewards.",
+      "published_at": "2026-12-09T18:59:52+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15491v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15491v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15491v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15491v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "让我们一步一步的失败:更好地与可靠的更差的教师抗衡",
+      "content_zh": "对抗性扭曲利用两种教师政策之间的逻辑概率差距所定义的奖励来培训学生政策,最近作为On-Political distillation的替代方案得到了关注。 然而,以往的做法通常将一个具体任务、经过RL培训的教师与一个基础政策作对比,将可扩展性限制在更大的教师模式和更广泛的任务领域。 相反,我们建议用一种鼓励不良行为的自然语言描述来将一个强健的教师与消极的本体相比。 这样就不再需要针对特定任务的RL培训,同时提供了一个简单和可解释的方法来控制对比性的奖励. 在数学推理任务方面,我们显示,引导负面老师向不正确或非刻板的推理,大大提升了奖励的训练效果,而使用特权信息或行为描述的正面引导只能产生微小收益. 我们通过“指导-成功率”分析这种不对称现象,“成功率”的定义是,从指导政策中选择完成的可能性优于(为正指导)或从基础政策中选择完成(为负指导)的可能性。 我们理论上表明,这一数量与学生在某些条件下对KL正规化参考政策的趋同率有关. 我们通过模拟显示,培训业绩遵循了指导-成功率趋势,即相应的对比奖励。 特别是,负面指导始终取得高于正面指导的成功率,提高其可靠性,进一步提高了奖励的培训效力。 我们的成果共同将自然语言指导确立为一种简单和直观的对比性蒸馏方法,同时强调指导-成功率是设计有效对比性奖励的有用标准。"
+    },
+    {
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "content": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient reliable, not noisy feedback is quite expensive. We introduce PESTO, or \"Paper-Extracted Surrogate Task Optimization\", an approach for improving a model's ability to provide research guidance by learning from focused research tasks from scientific papers. We decompose papers into connected decisions such as identifying literature gaps, proposing methods, designing experiments, and interpreting results, and turn them into shorter-horizon problems with criterion-level rubric rewards. Applying this construction across many papers makes individual decisions easier to evaluate while drawing supervision from a broad range of published research approaches. We train a 27B-parameter model with SFT followed by RL on tasks derived from ICML, ICLR, NeurIPS, and arXiv papers on AI/ML. Training improves performance on held-out research tasks and transfers to more open-ended settings where proposed ideas need to be implemented and evaluated. PESTO improves downstream research outcomes and shows qualitative evidence of broader exploration. In a case study, it develops an extension that improves upon the reproduced baseline of an ICML 2026 oral paper excluded from our training corpus.",
+      "published_at": "2026-12-09T18:40:59+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15445v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15445v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15445v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15445v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "通过研究AI研究论文指导研究的LLMs培训",
+      "content_zh": "难以培训语言模型,以便在无限制的研究问题上取得进展,因为有用的反馈难以预测地归因于个别的研究决定,例如提出想法,开发一种方法,或者设计一种实验. 直接规定对此类中间决定的奖励也可能变得过于规范化,缩小作为取得进展的有希望战略的重要性。 在AI的研究中,即使获得足够的可靠,没有吵闹的反馈也是相当昂贵的. 我们引入了PESTO,即\"Paper-Extracted Surgege Ask Optimation\",这是一种通过从科学论文中学习重点研究任务来提高模型提供研究指导的能力的方法. 我们把论文分解成相关决定,比如找出文献空白,提出方法,设计实验,以及解释结果,并将它们变成具有标准级名义奖励的较短范围的问题. 将这一构想应用于许多论文,使个人决定更容易评价,同时从广泛公布的研究方法中吸取监督。 我们用SFT培训一个27B参数模型,然后用RL来完成来自ICML、ICLR、NeurIPS和ARXiv文件关于AI/ML的任务。 培训可提高关于搁置研究任务的业绩,并将培训转移到需要落实和评价拟议想法的更加开放的环境。 PESTO改进了下游的研究成果,并展示了更广泛的探索的定性证据. 在一项案例研究中,它发展了一个扩展,改进了我们的培训大纲中不包括的2026年《国际商事仲裁示范法》口头文件的复制基线。"
+    },
+    {
+      "title": "Can Language Models Learn from Failures Alone at Test Time?",
+      "content": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward. This paper asks: how far can test-time training go when learning only from failures, without such fine-grained feedback? We adapt a range of existing optimization methods to this regime and propose Controlled Redistribution (CoRed), which treats failure-only TTT as controlled reshaping of the model's token-level predictive distribution. Across countdown games, math, and code tasks, CoRed improves both solvability and sample efficiency. On challenging math problems, CoRed enables Qwen3-4B-Instruct to solve more than as many problems as the frozen base model within 4,096 attempts, while substantially reducing the number of attempts required to reach the first correct solution on problems that the base model can eventually solve within 4,096 attempts. Our results demonstrate that substantial test-time adaptation is possible even when learning from failures alone.",
+      "published_at": "2026-12-09T18:33:24+00:00",
+      "links": [
+        {
+          "label": "arxiv",
+          "url": "https://arxiv.org/abs/2612.15433v1"
+        },
+        {
+          "label": "html",
+          "url": "https://arxiv.org/html/2612.15433v1"
+        },
+        {
+          "label": "pdf",
+          "url": "https://arxiv.org/pdf/2612.15433v1"
+        },
+        {
+          "label": "papers.cool",
+          "url": "https://papers.cool/arxiv/2612.15433v1"
+        }
+      ],
+      "tags": [
+        "cs.CL"
+      ],
+      "subject": "paper",
+      "source": "arxiv",
+      "score": 0.0,
+      "title_zh": "语言模型能在测试时间单独学习失败吗?",
+      "content_zh": "测试时间培训(TTT)是语言模型(LMs)在推论中经过参数更新的,它已成为使LMs适应个别问题的有希望的方法. 先前针对具体问题的TTT工作往往在山地攀登的环境下进行,在这种环境下,可以对候选人的解决方案进行精细奖赏的评价. 本文问:如果只从失败中学习,而没有如此精细的反馈,试训时间能走多远? 我们根据这个制度调整了一系列现有的优化方法,并提出了可控再分配(CoRed),它把只失败的TTT视为对模型的符号级预测分布的可控重塑. 在整个倒计时游戏,数学和代码任务中,CoRed既提高了溶解性,也提高了样本效率. 关于具有挑战性的数学问题,CoRed使Qune3-4B-Instruct能够在4,096尝试中解决超过冰冻基模型的众多问题,同时大大减少了为在4,096尝试中最终能够解决的问题达成第一个正确解决方案所需的尝试数量. 我们的结果表明,即使仅从失败中吸取教训,也有可能进行实质性的试验时间调整。"
+    }
+  ]
+}
